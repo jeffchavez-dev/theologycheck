@@ -6,10 +6,9 @@ tags:
   - "Reformed Theology"
   - "Soteriology"
   - "1689 Confession"
-draft: true
 author: "Jeff Chavez"
 updatedAt: "2026-12-17"
-updateCount: 4
+updateCount: 5
 ---
 
 Reprobation is one of the most difficult doctrines in all of Reformed theology to receive. 
