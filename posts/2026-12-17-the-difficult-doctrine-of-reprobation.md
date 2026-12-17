@@ -1,13 +1,20 @@
 ---
 title: "The Difficult Doctrine of Reprobation"
 date: "2026-12-17"
-excerpt: "Reformed theology does not flinch at the harder decrees of God. Reprobation, rightly understood, magnifies both the mercy and justice of the One who governs all things."
-tags: ["Reformed Theology", "Soteriology", "1689 Confession"]
-author: "Jeff Chavez"
+excerpt: "Reformed theology does not shrink at the harder decrees of God. Reprobation, rightly understood, magnifies both the mercy and justice of the One who governs all things."
+tags:
+  - "Reformed Theology"
+  - "Soteriology"
+  - "1689 Confession"
 draft: true
+author: "Jeff Chavez"
+updatedAt: "2026-12-17"
+updateCount: 1
 ---
 
-Reprobation is one of the most difficult doctrines in all of Reformed theology to receive.
+Reprobation is one of the most difficult doctrines in all of Reformed theology to receive. 
+
+## Reprobation According to Our Confession
 
 The [1689 Baptist Confession of Faith](/1689-federalism), in Chapter 3, Paragraph 3, states it plainly:
 
@@ -19,23 +26,35 @@ And again in Chapter 32, Paragraph 2:
 
 This paragraph contains the two aspects of predestination[^1]: election and reprobation.
 
-## Reprobation According to Our Confession
-
 According to our confession, **reprobation** is God's eternal decree to pass by the non-elect sinners, leaving them to act in their sin to receive the just penalty for their transgressions, all to the praise of His glorious justice. The confession focuses specifically on *preterition*, which simply means "passing by." God does not create sin in the reprobate; He passes them over, withholding the mercy He was never obligated to extend, and their destruction is owing to themselves.
 
-## The Biblical Witness
+## Reprobation according to the Scriptures
 
-The Scripture does not conceal this doctrine. Consider Romans 9:18: "So then He has mercy on whom He desires, and He hardens whom He desires." God has sovereign freedom in both mercy and hardening. No creature possesses a claim upon Him. Romans 9:20 follows immediately with the rebuke of the creature who would question the Potter: "On the contrary, who are you, O man, who answers back to God? The thing molded will not say to the molder, 'Why did you make me like this,' will it?" As the Potter, He has absolute freedom and right over the clay.
+The Scripture does not conceal this doctrine. You can only find the English word in the KJV once,
+Psalms 15:4 KJV — In whose eyes a *reprobate* is despised, But who honors those who fear the LORD; He swears to his own hurt and does not change;
 
-Romans 9:22-23 deepens this: "What if God, although willing to demonstrate His wrath and to make His power known, endured with much patience vessels of wrath prepared for destruction? And He did so to make known the riches of His glory upon vessels of mercy, which He prepared beforehand for glory." Here divine mercy and divine justice are set in purposeful contrast. It is worth pausing here, because one could object that God arbitrarily assigns wrath to some and mercy to others. Michael Horton addresses this squarely: "The 'whole lump' is guilty and corrupt. It is not a neutral lump of clay, but a condemned mass. God is not arbitrarily choosing some and rejecting others. Rather, he is choosing some of his enemies for salvation and leaving the rest to the destiny that all of us would have chosen for ourselves."[^2]
+The word reprobate comes from the Hebrew word which means a rejected, cast-away, or vile person. The Greek word used for this is found only in the Old Testament. But the root family is used in the New Testament through closely related words that bear the same idea. They are found in 1 Corinthians 5:13, Mark 7:22, Romans 1:29, and Ephesians 6:12. These are translated in English as "evil person," "wickedness," "malice," or "depravity." This is consistent with what we've seen above in our confession.
 
-Jude 1:4 presses the point further: "For certain persons have crept in unnoticed, those who were long beforehand marked out for this condemnation, ungodly persons who turn the grace of our God into licentiousness and deny our only Master and Lord, Jesus Christ." These are persons marked out for condemnation through their own wickedness. Their ordination to wrath does not precede their guilt; it encompasses it. Indeed, the Scripture teaches a sovereign design in all outcomes (Proverbs 16:4; 1 Peter 2:8): the wicked are prepared for the day of destruction, included in all things that God works out toward their proper end.
+Furthermore, consider Romans 9:18: "So then He has mercy on whom He desires, and He hardens whom He desires." 
+
+God has sovereign freedom in both mercy and hardening. No creature possesses a claim upon Him. Romans 9:20 follows immediately with the rebuke of the creature who would question the Potter: "On the contrary, who are you, O man, who answers back to God? The thing molded will not say to the molder, 'Why did you make me like this,' will it?" As the Sovereign Potter, He has absolute freedom and right over the clay.
+
+Romans 9:22-23 goes deeper this: "What if God, although willing to demonstrate His wrath and to make His power known, endured with much patience vessels of wrath prepared for destruction? And He did so to make known the riches of His glory upon vessels of mercy, which He prepared beforehand for glory." 
+
+Here the divine mercy and divine justice are set in contrast for our view. It is worth pausing here, because one could object that God arbitrarily or haphazardly assigns wrath to some and mercy to others. Michael Horton addresses this when he writes, "The 'whole lump' is guilty and corrupt. It is not a neutral lump of clay, but a condemned mass. God is not arbitrarily choosing some and rejecting others. Rather, he is choosing some of his enemies for salvation and leaving the rest to the destiny that all of us would have chosen for ourselves."[^2]
+
+Jude 1:4 also presses the point further: "For certain persons have crept in unnoticed, those who were long beforehand marked out for this condemnation, ungodly persons who turn the grace of our God into licentiousness and deny our only Master and Lord, Jesus Christ." 
+
+These are persons marked out for condemnation through their own wickedness. Their ordination to wrath does not precede their guilt; it encompasses it. Indeed, the Scripture teaches a sovereign design in all outcomes (Proverbs 16:4; 1 Peter 2:8): the wicked are prepared for the day of destruction, included in all things that God works out toward their proper end.
 
 ## Receiving This Doctrine Well
 
-The last paragraph of Chapter 3 of our confession gives necessary pastoral guidance. The doctrine of predestination is called a "high mystery" and is to "be handled with special prudence and care." Received rightly, it affords "matter of praise, reverence, and admiration of God, and of humility, diligence, and abundant consolation to all that sincerely obey the gospel."
+The last paragraph of Chapter 3 of our confession gives necessary pastoral and practical guidance. The doctrine of predestination is called a "high mystery" and is to "be handled with special prudence and care." Received rightly, it affords "matter of praise, reverence, and admiration of God, and of humility, diligence, and abundant consolation to all that sincerely obey the gospel."
 
 I am convinced this is exactly right. If we understand reprobation carefully and with humility, a praising heart should follow. For if not for God's mercy, we ourselves are those who stand condemned. The wonder is not that some are passed over; the wonder is that any are saved at all. Praise be unto Him through Christ who rescued us from our own folly.
+
+Let us be clear about this: God's justice is manifested in the eternal damnation of the reprobate, disobedient, and wicked sinners. God is not only glorified in the saving of sinners through His Son, but he is also glorified in the destruction of those who reject Him. 
+
 
 For further study, I commend the essay ["The Doctrine of Reprobation"](https://www.thegospelcoalition.org/essay/doctrine-of-reprobation/) by Richard Blaylock at The Gospel Coalition. He provides an accessible treatment as well as a list of resources for deeper study.
 
