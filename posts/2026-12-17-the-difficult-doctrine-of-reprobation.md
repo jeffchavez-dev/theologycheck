@@ -30,7 +30,7 @@ According to our confession, reprobation is God's eternal decree to pass by the 
 
 ## Reprobation according to the Scriptures
 
-The Scripture does not conceal this doctrine. You can only find the English word in the NASB once,
+The Scripture does not conceal this doctrine. You can only find the English word in the NASB[^2] once,
 Psalms 15:4 KJV — In whose eyes a *reprobate* is despised, But who honors those who fear the LORD; He swears to his own hurt and does not change;
 
 The word reprobate comes from the Hebrew word which means a rejected, cast-away, or vile person. The Greek word used for this is found only in the Old Testament. But the root family is used in the New Testament through closely related words that bear the same idea. They are found in 1 Corinthians 5:13, Mark 7:22, Romans 1:29, and Ephesians 6:12. These are translated in English as "evil person," "wickedness," "malice," or "depravity." This is consistent with what we've seen above in our confession.
@@ -41,7 +41,7 @@ God has sovereign freedom in both mercy and hardening. No creature possesses a c
 
 Romans 9:22-23 goes deeper into this: "What if God, although willing to demonstrate His wrath and to make His power known, endured with much patience vessels of wrath prepared for destruction? And He did so to make known the riches of His glory upon vessels of mercy, which He prepared beforehand for glory." 
 
-Here the divine mercy and divine justice are set in contrast for our view. It is worth pausing here, because one could object that God arbitrarily or haphazardly assigns wrath to some and mercy to others. Michael Horton addresses this when he writes, "The 'whole lump' is guilty and corrupt. It is not a neutral lump of clay, but a condemned mass. God is not arbitrarily choosing some and rejecting others. Rather, he is choosing some of his enemies for salvation and leaving the rest to the destiny that all of us would have chosen for ourselves."[^2]
+Here the divine mercy and divine justice are set in contrast for our view. It is worth pausing here, because one could object that God arbitrarily or haphazardly assigns wrath to some and mercy to others. Michael Horton addresses this when he writes, "The 'whole lump' is guilty and corrupt. It is not a neutral lump of clay, but a condemned mass. God is not arbitrarily choosing some and rejecting others. Rather, he is choosing some of his enemies for salvation and leaving the rest to the destiny that all of us would have chosen for ourselves."[^3]
 
 Jude 1:4 also presses the point further: "For certain persons have crept in unnoticed, those who were long beforehand marked out for this condemnation, ungodly persons who turn the grace of our God into licentiousness and deny our only Master and Lord, Jesus Christ." 
 
@@ -64,4 +64,6 @@ Soli Deo Gloria!
 
 [^1]: John Calvin defines predestination as "God's eternal decree, by which he compacted with himself what he willed to become of each man. For all are not created in equal condition; rather, eternal life is foreordained for some, eternal damnation for others. Therefore, as any man has been created to one or the other of these ends, we speak of him as predestined to life or to death." John Calvin, *Institutes of the Christian Religion* (3.21.5).
 
-[^2]: Horton, Michael. *For Calvinism*. Grand Rapids, MI: Zondervan, 2011.
+[^2]: The KJV uses the word "reprobate" seven times: Jeremiah 6:30; Romans 1:28; 2 Corinthians 13:5, 6, 7; 2 Timothy 3:8; Titus 1:16. The underlying Greek word (*adokimos*) means unapproved, worthless, castaway, and rejected — literally or morally.
+
+[^3]: Horton, Michael. *For Calvinism*. Grand Rapids, MI: Zondervan, 2011.
