@@ -8,7 +8,7 @@ tags:
   - "1689 Confession"
 author: "Jeff Chavez"
 updatedAt: "2026-12-17"
-updateCount: 5
+updateCount: 6
 ---
 
 Reprobation is one of the most difficult doctrines in all of Reformed theology to receive. 
@@ -29,10 +29,15 @@ According to our confession, reprobation is God's eternal decree to pass by the 
 
 ## Reprobation according to the Scriptures
 
-The Scripture does not conceal this doctrine. You can only find the English word in the NASB[^2] once,
-Psalms 15:4 KJV — In whose eyes a *reprobate* is despised, But who honors those who fear the LORD; He swears to his own hurt and does not change;
+The Scripture does not conceal this doctrine. You can only find the English word in the NASB once,
+Psalms 15:4 NASB— In whose eyes a *reprobate* is despised, But who honors those who fear the LORD; He swears to his own hurt and does not change;
 
-The word reprobate comes from the Hebrew word which means a rejected, cast-away, or vile person. The Greek word used for this is found only in the Old Testament. But the root family is used in the New Testament through closely related words that bear the same idea. They are found in 1 Corinthians 5:13, Mark 7:22, Romans 1:29, and Ephesians 6:12. These are translated in English as "evil person," "wickedness," "malice," or "depravity." This is consistent with what we've seen above in our confession.
+The word reprobate comes from the Hebrew word (*nim-as*) which means a rejected, cast-away, or vile person. The Greek word used for this is found only in the Old Testament. But the root family is used in the New Testament through closely related words that bear the same idea. They are found in 1 Corinthians 5:13, Mark 7:22, Romans 1:29, and Ephesians 6:12. These are translated in English as "evil person," "wickedness," "malice," or "depravity."
+
+In the King James Version, the English word is used in Romans 1:28[^2],
+"And even as they did not like to retain God in their knowledge, God gave them over to a *reprobate* mind, to do those things which are not convenient."
+
+The underlying Greek word (*adokimos*) means unapproved, worthless, castaway, and rejected — literally or morally.  This is consistent with what we've seen above in our confession.
 
 Furthermore, consider Romans 9:18: "So then He has mercy on whom He desires, and He hardens whom He desires." 
 
@@ -63,6 +68,6 @@ Soli Deo Gloria!
 
 [^1]: John Calvin defines predestination as "God's eternal decree, by which he compacted with himself what he willed to become of each man. For all are not created in equal condition; rather, eternal life is foreordained for some, eternal damnation for others. Therefore, as any man has been created to one or the other of these ends, we speak of him as predestined to life or to death." John Calvin, *Institutes of the Christian Religion* (3.21.5).
 
-[^2]: The KJV uses the word "reprobate" seven times: Jeremiah 6:30; Romans 1:28; 2 Corinthians 13:5, 6, 7; 2 Timothy 3:8; Titus 1:16. The underlying Greek word (*adokimos*) means unapproved, worthless, castaway, and rejected — literally or morally.
+[^2]: The KJV uses the word "reprobate" seven times: Jeremiah 6:30; Romans 1:28; 2 Corinthians 13:5, 6, 7; 2 Timothy 3:8; Titus 1:16. 
 
 [^3]: Horton, Michael. *For Calvinism*. Grand Rapids, MI: Zondervan, 2011.
