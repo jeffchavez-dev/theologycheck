@@ -9,7 +9,7 @@ tags:
 draft: true
 author: "Jeff Chavez"
 updatedAt: "2026-12-17"
-updateCount: 1
+updateCount: 2
 ---
 
 Reprobation is one of the most difficult doctrines in all of Reformed theology to receive. 
@@ -39,7 +39,7 @@ Furthermore, consider Romans 9:18: "So then He has mercy on whom He desires, and
 
 God has sovereign freedom in both mercy and hardening. No creature possesses a claim upon Him. Romans 9:20 follows immediately with the rebuke of the creature who would question the Potter: "On the contrary, who are you, O man, who answers back to God? The thing molded will not say to the molder, 'Why did you make me like this,' will it?" As the Sovereign Potter, He has absolute freedom and right over the clay.
 
-Romans 9:22-23 goes deeper this: "What if God, although willing to demonstrate His wrath and to make His power known, endured with much patience vessels of wrath prepared for destruction? And He did so to make known the riches of His glory upon vessels of mercy, which He prepared beforehand for glory." 
+Romans 9:22-23 goes deeper into this: "What if God, although willing to demonstrate His wrath and to make His power known, endured with much patience vessels of wrath prepared for destruction? And He did so to make known the riches of His glory upon vessels of mercy, which He prepared beforehand for glory." 
 
 Here the divine mercy and divine justice are set in contrast for our view. It is worth pausing here, because one could object that God arbitrarily or haphazardly assigns wrath to some and mercy to others. Michael Horton addresses this when he writes, "The 'whole lump' is guilty and corrupt. It is not a neutral lump of clay, but a condemned mass. God is not arbitrarily choosing some and rejecting others. Rather, he is choosing some of his enemies for salvation and leaving the rest to the destiny that all of us would have chosen for ourselves."[^2]
 
