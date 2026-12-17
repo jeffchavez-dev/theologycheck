@@ -33,7 +33,7 @@ Technical theological and Latin terms are used without hand-holding (*ad intra*,
 Real-life detail anchors theological content without becoming the point: "During our vacation trip to Cebu-Leyte, Dr. Derek Thomas' book... became my travel buddy." Footnoted parenthetical glosses clarify a term in your own voice right where it appears, rather than in a glossary.
 
 ## 9. Closing the piece
-Always ends with a short doxology, varied but consistent in kind: "To the Triune God alone be the glory!" / "Soli Deo Trino Gloria!" / "May the Triune God be praised!" Never a summary-recap paragraph before it — the doxology *is* the ending, sometimes preceded by a brief personal prayer or challenge to the reader/church.
+Always ends with a short doxology, varied but consistent in kind: "To the Triune God alone be the glory!" / "Soli Deo Gloria!" / "May the Triune God be praised!" Never a summary-recap paragraph before it — the doxology *is* the ending, sometimes preceded by a brief personal prayer or challenge to the reader/church.
 
 ## 10. Internal linking
 When drafting or editing a post, link key terms and topics to existing Theology Check posts wherever natural. Do not over-link — one link per concept, on first mention only. Use the slug-based URL (`/blog/slug`, not the full domain) so links work in both local and production.
