@@ -14,11 +14,16 @@ Lead with a short, declarative claim or a direct question that states the stakes
 - Long-form pieces (conference recaps, book reviews) are organized by the source's own structure — session by session, chapter by chapter — not by a theme you impose. Each section gets a short header with speaker/chapter name.
 - Prose carries sequencing ("First... Second... Finally") inline, within paragraphs — not as markdown bullet lists. Numbered points appear parenthetically inside sentences: "(1) the rarity of... and (2) Aquinas's object..."
 - Series posts include a visible roadmap of upcoming parts ("Coming Soon" list) when it's the first in a series.
+- When a post opens with a confession or creedal quote, it goes under the first section header — not as a freestanding block before all headers. The one-sentence opening claim stands alone, then the first header begins.
 
 ## 4. Quotation and citation
 - Heavy, confident use of long block quotes from primary and secondary sources — you let the source speak at length rather than paraphrasing it down.
 - Full scholarly footnotes: author, title, publisher, city, year, page number. "Ibid." for repeats. Footnotes also carry your own asides, definitions, and tangents (e.g., "Of paramount importance." as a one-line gloss).
 - You quote multiple scholars in conversation with each other on the same point (e.g., Gaine vs. Boersma vs. Parkison vs. Owen) rather than relying on one authority.
+- Secondary sources are introduced with "when he writes" or "writes" — not with editorial commentary first ("addresses this squarely," "responds to this directly"). Let the quote do the work; introduce the person, not the act.
+
+## 4a. Word studies
+- For key theological terms, ground them lexically before the doctrinal argument: give the Hebrew or Greek root, its range of meaning, and the English translations it generates across the NT/OT. This is done in the body of the post, not in a footnote. Use the KJV where it preserves the technical term most clearly (e.g., "reprobate" in Psalm 15:4 KJV). Then trace the cognate family into the NT even when the exact English word doesn't appear.
 
 ## 5. Transitions
 Favor "Indeed," "Nevertheless," "Therefore," "Finally," "Taken together," "In light of," "After all" at paragraph openings. Avoid "In conclusion" — you close with "Finally," "Taken together," or move straight into application instead.
@@ -34,6 +39,8 @@ Real-life detail anchors theological content without becoming the point: "During
 
 ## 9. Closing the piece
 Always ends with a short doxology, varied but consistent in kind: "To the Triune God alone be the glory!" / "Soli Deo Gloria!" / "May the Triune God be praised!" Never a summary-recap paragraph before it — the doxology *is* the ending, sometimes preceded by a brief personal prayer or challenge to the reader/church.
+
+Before the doxology, a short declarative "Let us be clear" statement may close the doctrinal argument with a blunt, plain assertion of what the post has established — not a summary, but a final nail. Example: "Let us be clear about this: God's justice is manifested in the eternal damnation of the reprobate... God is not only glorified in saving sinners through His Son, but also in the destruction of those who reject Him."
 
 ## 10. Internal linking
 When drafting or editing a post, link key terms and topics to existing Theology Check posts wherever natural. Do not over-link — one link per concept, on first mention only. Use the slug-based URL (`/blog/slug`, not the full domain) so links work in both local and production.
