@@ -9,14 +9,14 @@ tags:
 draft: true
 author: "Jeff Chavez"
 updatedAt: "2026-12-17"
-updateCount: 2
+updateCount: 3
 ---
 
 Reprobation is one of the most difficult doctrines in all of Reformed theology to receive. 
 
 ## Reprobation According to Our Confession
 
-The [1689 Baptist Confession of Faith](/1689-federalism), in Chapter 3, Paragraph 3, states it plainly:
+The [1689 Baptist Confession of Faith](https://www.the1689confession.com/), in Chapter 3, Paragraph 3, states it plainly:
 
 > "By the decree of God, for the manifestation of his glory, some men and angels are predestinated, or foreordained to eternal life through Jesus Christ, to the praise of his glorious grace; others being left to act in their sin to their just condemnation, to the praise of his glorious justice."
 
