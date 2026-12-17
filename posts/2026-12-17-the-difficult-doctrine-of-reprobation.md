@@ -9,7 +9,7 @@ tags:
 draft: true
 author: "Jeff Chavez"
 updatedAt: "2026-12-17"
-updateCount: 3
+updateCount: 4
 ---
 
 Reprobation is one of the most difficult doctrines in all of Reformed theology to receive. 
@@ -26,11 +26,11 @@ And again in Chapter 32, Paragraph 2:
 
 This paragraph contains the two aspects of predestination[^1]: election and reprobation.
 
-According to our confession, **reprobation** is God's eternal decree to pass by the non-elect sinners, leaving them to act in their sin to receive the just penalty for their transgressions, all to the praise of His glorious justice. The confession focuses specifically on *preterition*, which simply means "passing by." God does not create sin in the reprobate; He passes them over, withholding the mercy He was never obligated to extend, and their destruction is owing to themselves.
+According to our confession, reprobation is God's eternal decree to pass by the non-elect sinners, leaving them to act in their sin to receive the just penalty for their transgressions, all to the praise of His glorious justice. The confession focuses specifically on *preterition*, which simply means "passing by." God does not create sin in the reprobate; He passes them over, withholding the mercy He was never obligated to extend, and their destruction is owing to themselves.
 
 ## Reprobation according to the Scriptures
 
-The Scripture does not conceal this doctrine. You can only find the English word in the KJV once,
+The Scripture does not conceal this doctrine. You can only find the English word in the NASB once,
 Psalms 15:4 KJV — In whose eyes a *reprobate* is despised, But who honors those who fear the LORD; He swears to his own hurt and does not change;
 
 The word reprobate comes from the Hebrew word which means a rejected, cast-away, or vile person. The Greek word used for this is found only in the Old Testament. But the root family is used in the New Testament through closely related words that bear the same idea. They are found in 1 Corinthians 5:13, Mark 7:22, Romans 1:29, and Ephesians 6:12. These are translated in English as "evil person," "wickedness," "malice," or "depravity." This is consistent with what we've seen above in our confession.
