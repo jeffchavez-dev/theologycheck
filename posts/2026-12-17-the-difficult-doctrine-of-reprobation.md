@@ -49,7 +49,9 @@ Here the divine mercy and divine justice are set in contrast for our view. It is
 
 Jude 1:4 also presses the point further: "For certain persons have crept in unnoticed, those who were long beforehand marked out for this condemnation, ungodly persons who turn the grace of our God into licentiousness and deny our only Master and Lord, Jesus Christ." 
 
-These are persons marked out for condemnation through their own wickedness. Their ordination to wrath does not precede their guilt; it encompasses it. Indeed, the Scripture teaches a sovereign design in all outcomes (Proverbs 16:4; 1 Peter 2:8): the wicked are prepared for the day of destruction, included in all things that God works out toward their proper end. In God's decree to "pass by" over some men, it is in view of their wickedness and sins. John Murray writes, 
+These are persons marked out for condemnation through their own wickedness. Their ordination to wrath does not precede their guilt; it encompasses it. Indeed, the Scripture teaches a sovereign design in all outcomes (Proverbs 16:4; 1 Peter 2:8): the wicked are prepared for the day of destruction, included in all things that God works out toward their proper end. In God's decree to "pass by" over some men, it is in view of their wickedness and sins. John Murray writes,
+
+> "The ground of dishonor and wrath is sin and sin alone, but the reason why the non-elect are ordained to this dishonor and wrath while others, the elect are not, is solely due to the sovereign will of God."[^4]
 
 ## Receiving This Doctrine Well
 
@@ -71,3 +73,5 @@ Soli Deo Gloria!
 [^2]: The KJV uses the word "reprobate" seven times: Jeremiah 6:30; Romans 1:28; 2 Corinthians 13:5, 6, 7; 2 Timothy 3:8; Titus 1:16. 
 
 [^3]: Horton, Michael. *For Calvinism*. Grand Rapids, MI: Zondervan, 2011.
+
+[^4]: John Murray, *Collected Writings of John Murray*, Vol. 2: *Select Systematic Writings* (Edinburgh: Banner of Truth, 1977), 133.
