@@ -7,8 +7,8 @@ tags:
   - "Soteriology"
   - "1689 Confession"
 author: "Jeff Chavez"
-updatedAt: "2026-12-17"
-updateCount: 6
+updatedAt: "2026-12-18"
+updateCount: 7
 ---
 
 Reprobation is one of the most difficult doctrines in all of Reformed theology to receive. 
@@ -23,7 +23,7 @@ And again in Chapter 32, Paragraph 2:
 
 > "The end of God's appointing this day, is for the manifestation of the glory of his mercy, in the eternal salvation of the elect; and of his justice, in the eternal damnation of the reprobate, who are wicked and disobedient... but the wicked, who know not God, and obey not the gospel of Jesus Christ, shall be cast aside into everlasting torments, and punished with everlasting destruction, from the presence of the Lord, and from the glory of his power."
 
-This paragraph contains the two aspects of predestination[^1]: election and reprobation.
+This paragraph contains the two aspects of predestination[^1]: election and reprobation. 
 
 According to our confession, reprobation is God's eternal decree to pass by the non-elect sinners, leaving them to act in their sin to receive the just penalty for their transgressions, all to the praise of His glorious justice. The confession focuses specifically on *preterition*, which simply means "passing by." God does not create sin in the reprobate; He passes them over, withholding the mercy He was never obligated to extend, and their destruction is owing to themselves.
 
@@ -49,7 +49,7 @@ Here the divine mercy and divine justice are set in contrast for our view. It is
 
 Jude 1:4 also presses the point further: "For certain persons have crept in unnoticed, those who were long beforehand marked out for this condemnation, ungodly persons who turn the grace of our God into licentiousness and deny our only Master and Lord, Jesus Christ." 
 
-These are persons marked out for condemnation through their own wickedness. Their ordination to wrath does not precede their guilt; it encompasses it. Indeed, the Scripture teaches a sovereign design in all outcomes (Proverbs 16:4; 1 Peter 2:8): the wicked are prepared for the day of destruction, included in all things that God works out toward their proper end.
+These are persons marked out for condemnation through their own wickedness. Their ordination to wrath does not precede their guilt; it encompasses it. Indeed, the Scripture teaches a sovereign design in all outcomes (Proverbs 16:4; 1 Peter 2:8): the wicked are prepared for the day of destruction, included in all things that God works out toward their proper end. In God's decree to "pass by" over some men, it is in view of their wickedness and sins. John Murray writes, 
 
 ## Receiving This Doctrine Well
 
