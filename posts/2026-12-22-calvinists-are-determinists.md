@@ -3,12 +3,12 @@ title: "Calvinists are Determinists!"
 date: "2026-12-04"
 excerpt: "For a new (beginner) Calvinist, it is often tempting to deny, while aiming to affirm God’s absolute sovereignty, that people make genuine choices."
 tags:
-  - "Reformed"
   - "Philosophy"
   - "Soteriology"
+  - "Calvinism"
 author: "Jeff Chavez"
 updatedAt: "2026-12-23"
-updateCount: 1
+updateCount: 2
 ---
 
 For a new (beginner) Calvinist, it is often tempting to deny, while aiming to affirm God’s absolute sovereignty, that people make genuine choices. But this should not be the case. “**Calvinists are committed to a compatibilist view of free will**.” We affirm that determinism is consistent with human freedom, that is, we make free moral choices and perform morally responsible actions.
