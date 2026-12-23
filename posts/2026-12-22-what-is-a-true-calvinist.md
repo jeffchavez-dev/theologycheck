@@ -1,6 +1,6 @@
 ---
 title: "What is A True Calvinist?"
-date: "2026-12-22"
+date: "2026-12-01"
 excerpt: "Arrogant. Hyper-intellectuals. Combative. In the world of social media, Calvinism is almost always equated with these derogatory descriptions."
 tags:
   - "Reformed"
