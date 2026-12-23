@@ -45,7 +45,7 @@ Wright reminds us of where the five points lead when he writes,
 
 > "The five points supremely remind us that from beginning to end 'salvation belongs to the Lord' (Jonah 2:9)."[^5]
 
-Behind this salvation stands the decree of God. John Calvin writes,
+Behind this salvation stands the [decree of God](/blog/the-difficult-doctrine-of-reprobation). John Calvin writes,
 
 > "We call predestination God’s eternal decree, by which he compacted with himself what he willed to become of each man. For all are not created in equal condition; rather, eternal life is foreordained for some, eternal damnation for others."[^6]
 
@@ -55,7 +55,7 @@ Loraine Boettner gathers these doctrines together when he writes,
 
 ## Divine Sovereignty and Human Responsibility
 
-How about human responsibility? Shall we say that man is excused because God has decreed all things? David E. Alexander writes,
+How about [human responsibility](/blog/sovereignty-and-responsibility)? Shall we say that man is excused [because God has decreed all things](/blog/is-god-the-author-of-sin-yes-and-no)? David E. Alexander writes,
 
 > "Calvinist soteriology claims that humans are responsible though unable... to avoid sin; Calvinist determinism says humans are responsible even though how they act is decreed by God."[^8]
 
