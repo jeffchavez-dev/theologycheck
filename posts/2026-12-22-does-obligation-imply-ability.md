@@ -1,13 +1,13 @@
 ---
 title: "Does Obligation Imply Ability?"
-date: "2026-12-22"
+date: "2026-12-09"
 excerpt: "Here is a quick post on this question, especially in matters of salvation."
 tags:
-  - "Reformed"
   - "Soteriology"
-  - "Philosophy"
-draft: true
+  - "Calvinism"
 author: "Jeff Chavez"
+updatedAt: "2026-12-23"
+updateCount: 1
 ---
 
 *Here is a quick post on this question, especially in matters of salvation.*
