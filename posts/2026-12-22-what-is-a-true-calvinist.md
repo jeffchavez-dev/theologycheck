@@ -6,8 +6,10 @@ tags:
   - "Reformed"
   - "Book Review"
   - "Soteriology"
-draft: true
+  - "Calvinism"
 author: "Jeff Chavez"
+updatedAt: "2026-12-23"
+updateCount: 1
 ---
 
 Arrogant. Hyper-intellectuals. Combative. In the world of social media, Calvinism is almost always equated with these derogatory descriptions. But it should not be the case, in fact, a true Calvinist should not be. A proud and arrogant heart cannot co-exist with a Calvinist humbled by God’s transforming grace in Christ.
