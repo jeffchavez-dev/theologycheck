@@ -119,9 +119,9 @@ We find the same in the story of Joseph: "ye thought evil against me; but God me
 
 Nor does this truth make us idle. "Work out your own salvation with fear and trembling. For it is God which worketh in you both to will and to do of his good pleasure" (Philippians 2:12-13, KJV). God's working is the very reason for ours.
 
-The Westminster Confession of Faith states it with great care:
+The Second London Baptist Confession of 1689 states it with great care:
 
-> "God from all eternity did, by the most wise and holy counsel of His own will, freely, and unchangeably ordain whatsoever comes to pass; yet so, as thereby neither is God the author of sin, nor is violence offered to the will of the creatures, nor is the liberty or contingency of second causes taken away, but rather established."[^21]
+> "God hath decreed in himself, from all eternity, by the most wise and holy counsel of His own will, freely and unchangeably, all things, whatsoever comes to pass; yet so as thereby is God neither the author of sin nor hath fellowship with any therein; nor is violence offered to the will of the creature, nor yet is the liberty or contingency of second causes taken away, but rather established; in which appears His wisdom in disposing all things, and power and faithfulness in accomplishing His decree."[^21]
 
 D. A. Carson puts it in two propositions:
 
@@ -181,7 +181,7 @@ Soli Deo Gloria!
 
 [^20]: Boettner, *The Reformed Doctrine of Predestination*.
 
-[^21]: Westminster Confession of Faith, 3.1.
+[^21]: *The Second London Baptist Confession of Faith* (1689), 3.1.
 
 [^22]: D. A. Carson, *How Long, O Lord? Reflections on Suffering and Evil* (Grand Rapids, MI: Baker Academic, 2006).
 
