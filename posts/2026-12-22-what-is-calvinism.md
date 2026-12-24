@@ -13,74 +13,180 @@ What is Calvinism? Often called the "doctrines of grace," it is a soteriological
 
 ## The Definition of Calvinism
 
+Before we hear the theologians, let us hear the Apostle:
+
+> "For of him, and through him, and to him, are all things: to whom be glory for ever. Amen." (Romans 11:36, KJV)
+
+Paul closes his treatment of election and mercy not with a puzzle to be solved but with praise. All things are *of* God as their source, *through* Him as their cause, and *to* Him as their end. This includes the salvation of sinners. Calvinism, at its heart, is nothing more than taking this verse with full seriousness.
+
 I think it is best to let the theologians speak for themselves. B. B. Warfield writes,
 
-> "Whoever believes in God; whoever recognizes in the recesses of his soul his utter dependence on God; whoever in all his thought of salvation hears in his heart of hearts the echo of the *soli Deo gloria* of the evangelical profession—by whatever name he may call himself, or by whatever intellectual puzzles his logical understanding may be confused—Calvinism recognizes as implicitly a Calvinist..."
+> "Whoever believes in God; whoever recognizes in the recesses of his soul his utter dependence on God; whoever in all his thought of salvation hears in his heart of hearts the echo of the *soli Deo gloria* of the evangelical profession—by whatever name he may call himself, or by whatever intellectual puzzles his logical understanding may be confused—Calvinism recognizes as implicitly a Calvinist..."[^1]
+
+Shawn D. Wright gives a more particular definition when he writes,
+
+> "Calvinism is a particular way of understanding how a sinner is saved that differs from Catholicism, Lutheranism, and Arminianism."[^2]
+
+David E. Alexander sketches the picture of salvation in this way:
+
+> "The Calvinist picture of salvation goes basically like this: fallen man is unable to turn to God with saving faith, because fallen man is unwilling to turn to God (and is therefore responsible for his rebellion). Every believer is infallibly brought to faith, sustained in faith, and sanctified by the omnipotent power of the Holy Spirit."[^3]
 
 Charles Spurgeon is more blunt when he writes,
 
-> "It is a nickname to call it Calvinism; Calvinism is the gospel, and nothing else."
+> "I have my own private opinion that there is no such thing as preaching Christ and Him crucified, unless we preach what nowadays is called Calvinism... It is a nickname to call it Calvinism; Calvinism is the gospel, and nothing else."[^4]
 
-Indeed, to hold these doctrines is to rejoice in them. Shawn D. Wright writes,
+Indeed, [to hold these doctrines](/blog/what-is-a-true-calvinist) is to rejoice in them. Wright writes,
 
-> "Calvinism is an attempt to delight in what God delights in, namely, his sovereign glory."[^1]
+> "Calvinism is an attempt to delight in what God delights in, namely, his sovereign glory."[^5]
 
 ## Monergism and Synergism
 
-The dividing line is found in the question of who works in salvation. Michael Horton writes,
+The dividing line is found in the question of who works in salvation. Our Lord Himself answers it:
 
-> "Arminians affirm synergism (i.e., 'working together,' or cooperation between God’s grace and human willing and activity), while Calvinists affirm monergism (i.e., 'one-working,' or God’s grace as the effectual source of election, redemption, faith, and perseverance)."[^2]
+> "No man can come to me, except the Father which hath sent me draw him: and I will raise him up at the last day." (John 6:44, KJV)
 
-Matthew M. Barrett presses the same point when he writes,
+> "But God, who is rich in mercy, for his great love wherewith he loved us, even when we were dead in sins, hath quickened us together with Christ, (by grace ye are saved;)" (Ephesians 2:4-5, KJV)
 
-> "Monergism, says Warfield, is the 'hall-mark' of Calvinism. Therefore, in a real sense, the Calvinism-Arminianism debate comes down to this essential issue: Does God act alone effectually to call and regenerate the dead and passive sinner from death to new life, causing the sinner to respond in faith and repentance (i.e., monergism)? Or, as the Arminian must have it, is man active, cooperating with or resisting God’s grace, so that the efficacy of divine grace is dependent upon the will of man (i.e., synergism)?"[^3]
+Notice the two things said of the sinner: he *cannot* come, and he is *dead*. A dead man does not assist in his own resurrection. The drawing is the Father's, and the quickening is God's. Notice too that everyone so drawn is also raised up at the last day.
 
-Does monergism, then, violate the will of man? God forbid! R. C. Sproul writes,
+The terms themselves are helpful. *Monergism* comes from the Greek *monos* (alone) and *ergon* (work), while *synergism* comes from *syn* (together) and *ergon*. Paul does use the cognate *synergoi*, "labourers together with God" (1 Corinthians 3:9, KJV), but there he speaks of ministers laboring in God's field, not of dead sinners raising themselves to life. Michael Horton writes,
 
-> "The monergistic regeneration of Reformed theology, however, does not violate the sinner’s will. Indeed it is a change of the sinner’s will wrought by the sovereign agency of God. It is precisely this work of God that liberates the sinner from slavery."[^4]
+> "Arminians affirm synergism (i.e., 'working together,' or cooperation between God’s grace and human willing and activity), while Calvinists affirm monergism (i.e., 'one-working,' or God’s grace as the effectual source of election, redemption, faith, and perseverance)."[^6]
+
+R. C. Sproul explains the same distinction when he writes,
+
+> "Monergistic regeneration means that regeneration is accomplished by a single actor, God. It means literally a 'one-working.' Synergism, on the other hand, refers to a work that involves the action of two or more parties. It is a co-working."[^7]
+
+Matthew M. Barrett presses the point further when he writes,
+
+> "Monergism, says Warfield, is the 'hall-mark' of Calvinism. Therefore, in a real sense, the Calvinism-Arminianism debate comes down to this essential issue: Does God act alone effectually to call and regenerate the dead and passive sinner from death to new life, causing the sinner to respond in faith and repentance (i.e., monergism)? Or, as the Arminian must have it, is man active, cooperating with or resisting God’s grace, so that the efficacy of divine grace is dependent upon the will of man (i.e., synergism)?"[^8]
+
+And again,
+
+> "Prior to effectual calling and regeneration, the will of man is in bondage to sin. Therefore, the will is not active, but passive, that is, passive toward the things of God. If it were active, then synergism would follow. However, in monergism, the will is completely and totally passive..."[^9]
+
+James M. Boice and Philip Ryken state the contrast plainly:
+
+> "While the former [Calvinism] declares that God alone saves sinners, the latter [Arminianism] gives the impression that God enables sinners to have some part in saving themselves... Rather than depending exclusively on divine grace, salvation depends partly on a human response."[^10]
+
+Does monergism, then, violate the will of man? God forbid! Sproul writes,
+
+> "The monergistic regeneration of Reformed theology, however, does not violate the sinner’s will. Indeed it is a change of the sinner’s will wrought by the sovereign agency of God. It is precisely this work of God that liberates the sinner from slavery."[^11]
 
 ## The Five Points and the Doctrines of Grace
 
-Wright reminds us of where the five points lead when he writes,
+The key text here is as short as it is sweeping: "Salvation is of the LORD" (Jonah 2:9, KJV). Wright reminds us of where the five points lead when he writes,
 
-> "The five points supremely remind us that from beginning to end 'salvation belongs to the Lord' (Jonah 2:9)."[^5]
+> "The five points supremely remind us that from beginning to end 'salvation belongs to the Lord' (Jonah 2:9)."[^12]
+
+Each of the five points has its own ground in Scripture. First, total depravity: "the carnal mind is enmity against God: for it is not subject to the law of God, neither indeed can be. So then they that are in the flesh cannot please God" (Romans 8:7-8, KJV). The problem is not merely that man does not submit but that he cannot. Second, unconditional election: God "hath chosen us in him before the foundation of the world, that we should be holy... according to the good pleasure of his will" (Ephesians 1:4-5, KJV). We were chosen *that* we should be holy, not *because* God foresaw that we would be. Third, particular redemption: "I lay down my life for the sheep" (John 10:15, KJV). Fourth, effectual grace: "All that the Father giveth me shall come to me" (John 6:37, KJV). Our Lord does not say that they *may* come but that they *shall*. Finally, the perseverance of the saints: "they shall never perish, neither shall any man pluck them out of my hand" (John 10:28, KJV).
+
+Horton summarizes them when he writes,
+
+> "Total depravity: Our bondage to sin in Adam is complete in its extensiveness... Unconditional election: Out of his lavish grace, the Father chose out of the fallen race a people... Particular redemption: Christ’s death is sufficient for the whole world, but secured the redemption of the elect... Effectual grace: The Holy Spirit unites sinners to Christ... Perseverance of the saints: All of those chosen, redeemed, and regenerated will be given the gift of persevering faith..."[^13]
+
+Scott Christensen walks through the familiar acrostic as well:
+
+> "The T stands for total depravity, which indicates that humanity is in bondage to sin. The U stands for unconditional election, which indicates that God chooses people for salvation wholly apart from anything they do. The L stands for limited atonement... The I stands for irresistible grace... The P stands for perseverance of the saints..."[^14]
 
 Behind this salvation stands the [decree of God](/blog/the-difficult-doctrine-of-reprobation). John Calvin writes,
 
-> "We call predestination God’s eternal decree, by which he compacted with himself what he willed to become of each man. For all are not created in equal condition; rather, eternal life is foreordained for some, eternal damnation for others."[^6]
+> "We call predestination God’s eternal decree, by which he compacted with himself what he willed to become of each man. For all are not created in equal condition; rather, eternal life is foreordained for some, eternal damnation for others."[^15]
+
+The Canons of Dort likewise confess,
+
+> "This election was not founded upon foreseen faith, and the obedience of faith, holiness, or any other good quality or disposition in man, as the prerequisite, cause, or condition on which it depended, but men are chosen to faith and to the obedience of faith... (Eph. 1:4)."[^16]
 
 Loraine Boettner gathers these doctrines together when he writes,
 
-> "Calvinism holds that as a result of the fall into sin all men in themselves are guilty, corrupted, hopelessly lost; that from this fallen mass God sovereignly elects some to salvation through Christ, while passing by others; that Christ is sent to redeem His people by a purely substitutionary atonement; that the Holy Spirit efficaciously applies this redemption to the elect; and that all of the elect are infallibly brought to salvation."[^7]
+> "Calvinism holds that as a result of the fall into sin all men in themselves are guilty, corrupted, hopelessly lost; that from this fallen mass God sovereignly elects some to salvation through Christ, while passing by others; that Christ is sent to redeem His people by a purely substitutionary atonement; that the Holy Spirit efficaciously applies this redemption to the elect; and that all of the elect are infallibly brought to salvation."[^17]
+
+In the words of Boice and Ryken, "The doctrines of grace preserve the gospel of grace."[^18]
 
 ## Divine Sovereignty and Human Responsibility
 
-How about [human responsibility](/blog/sovereignty-and-responsibility)? Shall we say that man is excused [because God has decreed all things](/blog/is-god-the-author-of-sin-yes-and-no)? David E. Alexander writes,
+How about [human responsibility](/blog/sovereignty-and-responsibility)? Shall we say that man is excused [because God has decreed all things](/blog/is-god-the-author-of-sin-yes-and-no)? Consider the greatest sin ever committed:
 
-> "Calvinist soteriology claims that humans are responsible though unable... to avoid sin; Calvinist determinism says humans are responsible even though how they act is decreed by God."[^8]
+> "Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain." (Acts 2:23, KJV)
 
-Wright answers with compatibilism when he writes,
+In one sentence Peter affirms both. The cross was according to God's determinate counsel, and the hands that crucified our Lord were *wicked* hands. Horton writes,
 
-> "Compatibilism is the best way to relate God’s sovereignty and human responsibility without downplaying either of them... Only biblical compatibilism (i.e., Calvinism) takes enough account of the Bible’s dual emphasis on God’s absolute sovereignty and true human responsibility."[^9]
+> "Although humans are held responsible for their wicked acts in Jesus’ crucifixion, he was 'delivered up according to the definite plan and foreknowledge of God' (Acts 2:23; Acts 4:27–28)."[^19]
+
+We find the same in the story of Joseph: "ye thought evil against me; but God meant it unto good" (Genesis 50:20, KJV). There is one act with two intentions, the brothers' evil and God's good. Boettner writes,
+
+> "A classic example of the co-operation of Divine sovereignty and human freedom is found in the story of Joseph... 'As for you, ye meant evil against me; but God meant it for good, to bring to pass, as it is this day, to save much people alive' (Gen. 50:20)."[^20]
+
+Nor does this truth make us idle. "Work out your own salvation with fear and trembling. For it is God which worketh in you both to will and to do of his good pleasure" (Philippians 2:12-13, KJV). God's working is the very reason for ours.
+
+The Westminster Confession of Faith states it with great care:
+
+> "God from all eternity did, by the most wise and holy counsel of His own will, freely, and unchangeably ordain whatsoever comes to pass; yet so, as thereby neither is God the author of sin, nor is violence offered to the will of the creatures, nor is the liberty or contingency of second causes taken away, but rather established."[^21]
+
+D. A. Carson puts it in two propositions:
+
+> "1. God is absolutely sovereign, but his sovereignty never functions in such a way that human responsibility [and freedom] is curtailed, minimized, or maligned. 2. Human beings are morally responsible creatures—they significantly choose, rebel, obey, believe, defy, make decisions, and so forth, and they are rightly held accountable for such actions; but this characteristic never functions so as to make God absolutely contingent."[^22]
+
+But someone may object: [does obligation not imply ability](/blog/does-obligation-imply-ability)? Alexander writes,
+
+> "Calvinist soteriology claims that humans are responsible though unable... to avoid sin; Calvinist determinism says humans are responsible even though how they act is decreed by God."[^23]
+
+Does this make [Calvinists determinists](/blog/calvinists-are-determinists)? In a sense, yes, but not fatalists. Wright answers with compatibilism when he writes,
+
+> "Compatibilism is the best way to relate God’s sovereignty and human responsibility without downplaying either of them... Only biblical compatibilism (i.e., Calvinism) takes enough account of the Bible’s dual emphasis on God’s absolute sovereignty and true human responsibility."[^24]
+
+Indeed, he writes that compatibilism, "the truth that God is completely sovereign and at the same time humans are truly responsible," is "taught and assumed throughout Scripture."[^25]
 
 Let us be clear about this: salvation is entirely the work of God from beginning to end. The sinner is responsible, God is sovereign, and all the glory belongs to Him alone.
 
 Soli Deo Gloria!
 
-[^1]: Shawn D. Wright, *40 Questions About Calvinism* (Grand Rapids, MI: Kregel Academic, 2019).
+[^1]: B. B. Warfield.
 
-[^2]: Michael Horton, *For Calvinism* (Grand Rapids, MI: Zondervan, 2011).
+[^2]: Shawn D. Wright, *40 Questions About Calvinism* (Grand Rapids, MI: Kregel Academic, 2019).
 
-[^3]: Matthew M. Barrett, ed., *Whomever He Wills: A Surprising Display of Sovereign Mercy* (Cape Coral, FL: Founders Press, 2012).
+[^3]: David E. Alexander, *Calvinism and the Problem of Evil* (Eugene, OR: Pickwick Publications, 2016).
 
-[^4]: R. C. Sproul, *Willing to Believe: The Controversy over Free Will* (Grand Rapids, MI: Baker Books, 1997).
+[^4]: Charles Spurgeon.
 
 [^5]: Wright, *40 Questions About Calvinism*.
 
-[^6]: John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge (Grand Rapids, MI: Wm. B. Eerdmans Publishing Company, 1989), 3.21.5.
+[^6]: Michael Horton, *For Calvinism* (Grand Rapids, MI: Zondervan, 2011).
 
-[^7]: Loraine Boettner, *The Reformed Doctrine of Predestination* (Philadelphia: Presbyterian and Reformed Publishing Company, 1932).
+[^7]: R. C. Sproul, *Willing to Believe: The Controversy over Free Will* (Grand Rapids, MI: Baker Books, 1997).
 
-[^8]: David E. Alexander, *Calvinism and the Problem of Evil* (Eugene, OR: Pickwick Publications, 2016).
+[^8]: Matthew M. Barrett, ed., *Whomever He Wills: A Surprising Display of Sovereign Mercy* (Cape Coral, FL: Founders Press, 2012).
 
-[^9]: Wright, *40 Questions About Calvinism*.
+[^9]: Ibid.
+
+[^10]: James M. Boice and Philip Ryken.
+
+[^11]: Sproul, *Willing to Believe*.
+
+[^12]: Wright, *40 Questions About Calvinism*.
+
+[^13]: Horton, *For Calvinism*.
+
+[^14]: Scott Christensen, *What About Free Will? Reconciling Our Choices with God’s Sovereignty* (Phillipsburg, NJ: P&R Publishing, 2016).
+
+[^15]: John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge (Grand Rapids, MI: Wm. B. Eerdmans Publishing Company, 1989), 3.21.5.
+
+[^16]: Canons of Dort, First Head of Doctrine, Article 9.
+
+[^17]: Loraine Boettner, *The Reformed Doctrine of Predestination* (Philadelphia: Presbyterian and Reformed Publishing Company, 1932).
+
+[^18]: Boice and Ryken.
+
+[^19]: Horton, *For Calvinism*.
+
+[^20]: Boettner, *The Reformed Doctrine of Predestination*.
+
+[^21]: Westminster Confession of Faith, 3.1.
+
+[^22]: D. A. Carson, *How Long, O Lord? Reflections on Suffering and Evil* (Grand Rapids, MI: Baker Academic, 2006).
+
+[^23]: Alexander, *Calvinism and the Problem of Evil*.
+
+[^24]: Wright, *40 Questions About Calvinism*.
+
+[^25]: Ibid.
