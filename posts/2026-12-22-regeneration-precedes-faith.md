@@ -1,10 +1,12 @@
 ---
 title: "Regeneration Precedes Faith and John 20:31"
-date: "2026-12-22"
+date: "2026-12-16"
 excerpt: "\"Regeneration Precedes Faith\" captures what the Bible teaches about God’s supernatural and effectual grace upon the hearts of sinners so that they may believe in Christ to the saving of their souls."
 tags:
   - "Reformed"
   - "Soteriology"
+  - "Calvinism"
+dropCapParagraph: 1
 author: "Jeff Chavez"
 updatedAt: "2026-12-24"
 updateCount: 1
