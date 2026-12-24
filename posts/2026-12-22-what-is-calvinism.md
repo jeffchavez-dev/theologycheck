@@ -147,11 +147,11 @@ Let us be clear about this: salvation is entirely the work of God from beginning
 
 Soli Deo Gloria!
 
-[^1]: B. B. Warfield.
+[^1]: B. B. Warfield, quoted in Shawn D. Wright, *40 Questions About Calvinism* (Grand Rapids, MI: Kregel Academic, 2019).
 
-[^2]: Shawn D. Wright, *40 Questions About Calvinism* (Grand Rapids, MI: Kregel Academic, 2019).
+[^2]: Wright, *40 Questions About Calvinism*.
 
-[^3]: Charles Spurgeon.
+[^3]: Charles Spurgeon, quoted in Matthew M. Barrett, ed., *Whomever He Wills: A Surprising Display of Sovereign Mercy* (Cape Coral, FL: Founders Press, 2012).
 
 [^4]: Wright, *40 Questions About Calvinism*.
 
@@ -159,11 +159,11 @@ Soli Deo Gloria!
 
 [^6]: R. C. Sproul, *Willing to Believe: The Controversy over Free Will* (Grand Rapids, MI: Baker Books, 1997).
 
-[^7]: Matthew M. Barrett, ed., *Whomever He Wills: A Surprising Display of Sovereign Mercy* (Cape Coral, FL: Founders Press, 2012).
+[^7]: Barrett, *Whomever He Wills*.
 
 [^8]: Ibid.
 
-[^9]: James M. Boice and Philip Ryken.
+[^9]: James M. Boice and Philip Ryken, quoted in Barrett, *Whomever He Wills*.
 
 [^10]: Sproul, *Willing to Believe*.
 
@@ -179,7 +179,7 @@ Soli Deo Gloria!
 
 [^16]: Loraine Boettner, *The Reformed Doctrine of Predestination* (Philadelphia: Presbyterian and Reformed Publishing Company, 1932).
 
-[^17]: Boice and Ryken.
+[^17]: Boice and Ryken, quoted in Barrett, *Whomever He Wills*.
 
 [^18]: Horton, *For Calvinism*.
 
