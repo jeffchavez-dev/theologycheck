@@ -5,9 +5,10 @@ excerpt: "As Christianity continued to spread in the early 4th to the 5th centur
 tags:
   - "Classical Theism"
   - "Christology"
-draft: true
 dropCapParagraph: 2
 author: "NoblemanPH"
+updatedAt: "2026-12-24"
+updateCount: 1
 ---
 
 *A guest post from a friend, NoblemanPH, a student of [IRBS](https://www.facebook.com/IRBSTheologicalSeminary). The reader may read this article in [Academia](https://www.academia.edu/184584133/Against_Nestorianism_A_Synopsis_on_Nestorius_and_His_Two_Sons_Christology).*
