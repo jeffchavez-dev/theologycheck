@@ -5,13 +5,14 @@ excerpt: "Calvinism, often called the doctrines of grace, confesses that salvati
 tags:
   - "Reformed"
   - "Soteriology"
-draft: true
 author: "Jeff Chavez"
+updatedAt: "2026-12-24"
+updateCount: 1
 ---
 
-I recently attended an event where someone asked the speaker whether he believes in Calvinism or Arminianism. In response, the speaker said that the biblical data shows God's sovereignty in the saving of sinners, and he also affirmed that regeneration precedes faith. Yet he did not directly say which of the two he affirms. So I nudged the one who asked and said something like, "So, the speaker is a Calvinist." To this he replied, "It should be balanced." That reply left me asking: can we really balance Calvinism and Arminianism? To answer this, let us first ask what Calvinism is and what its key tenets are.
+I recently attended an event where a question was asked whether the speaker believes in Calvinism or Arminianism. The speaker answered that the Biblical data shows God's sovereignty over the saving of the sinners, and he also affirmed that regeneration precedes faith. But he didn't directly say whether he affirms Calvinism or Arminianism. I nudged the questioner saying something like, "So, the speaker is a Calvinist." The questioner responded, "It should be balanced." Can we really balance Calvinism and Arminianism? Let's first ask what Calvinism is and what its key tenets are, then answer this question along the way.
 
-Calvinism, often called the "doctrines of grace," is a soteriological and theological framework centered on the absolute sovereignty of God, the total inability of fallen humanity, and the monergistic work of divine redemption.
+First, what is Calvinism? Often called the "doctrines of grace," it is a soteriological and theological framework centered on the absolute sovereignty of God, the total inability of fallen humanity, and the monergistic work of divine redemption.
 
 ## The Definition of Calvinism
 
