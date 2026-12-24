@@ -9,10 +9,10 @@ tags:
 dropCapParagraph: 1
 author: "Jeff Chavez"
 updatedAt: "2026-12-24"
-updateCount: 3
+updateCount: 4
 ---
 
-I recently attended an event where someone asked the speaker whether he believes in Calvinism or Arminianism. In response, the speaker said that the biblical data shows God's sovereignty in the saving of sinners, and he also affirmed that regeneration precedes faith. Yet he did not directly say which of the two he affirms. So I nudged the one who asked and said something like, "So, the speaker is a Calvinist." To this he replied, "It should be balanced." That reply left me asking: can we really balance Calvinism and Arminianism? To answer this, let us first ask what Calvinism is and what its key tenets are.
+I recently attended an event where someone asked the speaker whether he believes in Calvinism or Arminianism. In response, the speaker said that the biblical data shows God's sovereignty in the saving of sinners, and he also affirmed that [regeneration precedes faith](https://theologycheck.blog/blog/regeneration-precedes-faith). Yet he did not directly say which of the two he affirms. So I nudged the one who asked and said something like, "So, the speaker is a Calvinist." To this he replied, "It should be balanced." That reply left me asking: can we really balance Calvinism and Arminianism? To answer this, let us first ask what Calvinism is and what its key tenets are.
 
 Calvinism, often called the "doctrines of grace," is a soteriological and theological framework centered on the absolute sovereignty of God, the total inability of fallen humanity, and the monergistic work of divine redemption.
 
@@ -28,17 +28,7 @@ I think it is best to let the theologians speak for themselves. B. B. Warfield w
 
 > "Whoever believes in God; whoever recognizes in the recesses of his soul his utter dependence on God; whoever in all his thought of salvation hears in his heart of hearts the echo of the *soli Deo gloria* of the evangelical profession—by whatever name he may call himself, or by whatever intellectual puzzles his logical understanding may be confused—Calvinism recognizes as implicitly a Calvinist..."[^1]
 
-Shawn D. Wright gives a more particular definition when he writes,
-
-> "Calvinism is a particular way of understanding how a sinner is saved that differs from Catholicism, Lutheranism, and Arminianism."[^2]
-
-The prince of preachers, Charles Spurgeon is more blunt when he writes,
-
-> "I have my own private opinion that there is no such thing as preaching Christ and Him crucified, unless we preach what nowadays is called Calvinism... It is a nickname to call it Calvinism; Calvinism is the gospel, and nothing else."[^3]
-
-Indeed, [to hold these doctrines](/blog/what-is-a-true-calvinist) is to rejoice in them. Wright writes,
-
-> "Calvinism is an attempt to delight in what God delights in, namely, his sovereign glory."[^4]
+Shawn D. Wright gives a more particular definition when he writes, "Calvinism is a particular way of understanding how a sinner is saved that differs from Catholicism, Lutheranism, and Arminianism."[^2] The prince of preachers, Charles Spurgeon, is more blunt when he writes, "I have my own private opinion that there is no such thing as preaching Christ and Him crucified, unless we preach what nowadays is called Calvinism... It is a nickname to call it Calvinism; Calvinism is the gospel, and nothing else."[^3] Indeed, [to hold these doctrines](/blog/what-is-a-true-calvinist) is to rejoice in them, for "Calvinism is an attempt to delight in what God delights in, namely, his sovereign glory."[^4]
 
 Calvinism is Reformed in that it wholeheartedly embraces *Soli Deo Gloria*.
 
@@ -52,43 +42,23 @@ The dividing line is found in the question of who works in salvation. When I was
 
 Notice the two things said of the sinner: he *cannot* come, and he is *dead*. A dead man does not assist in his own resurrection. The drawing is the Father's, and the quickening is God's. Notice too that everyone so drawn is also raised up at the last day.
 
-The terms themselves are helpful. *Monergism* comes from the Greek *monos* (alone) and *ergon* (work), while *synergism* comes from *syn* (together) and *ergon*. Paul does use the cognate *synergoi*, "labourers together with God" (1 Corinthians 3:9, KJV), but there he speaks of ministers laboring in God's field, not of dead sinners raising themselves to life. Michael Horton writes,
+The terms themselves are helpful. *Monergism* comes from the Greek *monos* (alone) and *ergon* (work), while *synergism* comes from *syn* (together) and *ergon*. Paul does use the cognate *synergoi*, "labourers together with God" (1 Corinthians 3:9, KJV), but there he speaks of ministers laboring in God's field, not of dead sinners raising themselves to life.  Put simply, "Arminians affirm synergism (i.e., 'working together,' or cooperation between God’s grace and human willing and activity), while Calvinists affirm monergism (i.e., 'one-working,' or God’s grace as the effectual source of election, redemption, faith, and perseverance)."[^5]
 
-> "Arminians affirm synergism (i.e., 'working together,' or cooperation between God’s grace and human willing and activity), while Calvinists affirm monergism (i.e., 'one-working,' or God’s grace as the effectual source of election, redemption, faith, and perseverance)."[^5]
+This distinction is also affirmed by R. C. Sproul in saying that "Monergistic regeneration means that regeneration is accomplished by a single actor, God. It means literally a 'one-working.' Synergism, on the other hand, refers to a work that involves the action of two or more parties. It is a co-working."[^6] Matthew M. Barrett presses the point further when he cites Warfield, saying that Monergism is the 'hall-mark' of Calvinism. He concludes by asking these two questions:
 
-R. C. Sproul explains the same distinction when he writes,
+> "Does God act alone effectually to call and regenerate the dead and passive sinner from death to new life, causing the sinner to respond in faith and repentance (i.e., monergism)? Or, as the Arminian must have it, is man active, cooperating with or resisting God’s grace, so that the efficacy of divine grace is dependent upon the will of man (i.e., synergism)?"[^7]
 
-> "Monergistic regeneration means that regeneration is accomplished by a single actor, God. It means literally a 'one-working.' Synergism, on the other hand, refers to a work that involves the action of two or more parties. It is a co-working."[^6]
-
-Matthew M. Barrett presses the point further when he writes,
-
-> "Monergism, says Warfield, is the 'hall-mark' of Calvinism. Therefore, in a real sense, the Calvinism-Arminianism debate comes down to this essential issue: Does God act alone effectually to call and regenerate the dead and passive sinner from death to new life, causing the sinner to respond in faith and repentance (i.e., monergism)? Or, as the Arminian must have it, is man active, cooperating with or resisting God’s grace, so that the efficacy of divine grace is dependent upon the will of man (i.e., synergism)?"[^7]
-
-And again,
-
-> "Prior to effectual calling and regeneration, the will of man is in bondage to sin. Therefore, the will is not active, but passive, that is, passive toward the things of God. If it were active, then synergism would follow. However, in monergism, the will is completely and totally passive..."[^8]
-
-James M. Boice and Philip Ryken state the contrast plainly:
-
-> "While the former [Calvinism] declares that God alone saves sinners, the latter [Arminianism] gives the impression that God enables sinners to have some part in saving themselves... Rather than depending exclusively on divine grace, salvation depends partly on a human response."[^9]
+As a sinner dead in sin, man is wholly passive in passing from death to life. God's supernatural work must bring him to life as Christ's life-giving word called Lazarus from the dead. It's hard to conclude that a God-hating sinner dead in sin will desire life. James M. Boice and Philip Ryken state the contrast plainly: "While the former [Calvinism] declares that God alone saves sinners, the latter [Arminianism] gives the impression that God enables sinners to have some part in saving themselves... Rather than depending exclusively on divine grace, salvation depends partly on a human response."[^9] A salvation that partly depends on the response of the sinner is not the Biblical teaching. God overcomes our deadness in sin by working a miracle in our stubborn and hard hearts.
 
 Does monergism, then, violate the will of man? God forbid! Sproul writes,
 
 > "The monergistic regeneration of Reformed theology, however, does not violate the sinner’s will. Indeed it is a change of the sinner’s will wrought by the sovereign agency of God. It is precisely this work of God that liberates the sinner from slavery."[^10]
 
-The point is, our salvation does not hinge on our decision or the sinner's prayer. God Himself makes us willing to come to Him with a changed heart and humble will to embrace Christ as Savior.  
-
-Here we see that there is no need to balance Calvinism and Arminianism since,
-
-> "One says that man and God have to cooperate in salvation (Arminianism), while the other says salvation is a gift of God (Calvinism). They cannot both be correct."[^11]
-
-Calvinism and Arminianism cannot be fully synthesized because one system attributes salvation entirely to God's monergistic grace, while the other makes salvation contingent upon synergistic human choice.
+The point is, our salvation does not hinge on our decision or the sinner's prayer. God Himself makes us willing to come to Him with a changed heart and humble will to embrace Christ as Savior. Here we see that there is no need to balance Calvinism and Arminianism since, "One says that man and God have to cooperate in salvation (Arminianism), while the other says salvation is a gift of God (Calvinism). They cannot both be correct."[^11] Calvinism and Arminianism cannot be fully synthesized because one system attributes salvation entirely to God's monergistic grace, while the other makes salvation contingent upon synergistic human choice.
 
 ## The Five Points and the Doctrines of Grace
 
-The key text here is found in the words of Jonah inside the belly of the fish: "Salvation is of the LORD" (Jonah 2:9, KJV). Wright reminds us of where the five points lead when he writes,
-
-> "The five points supremely remind us that from beginning to end 'salvation belongs to the Lord' (Jonah 2:9)."[^12]
+The key text here is found in the words of Jonah inside the belly of the fish: "Salvation is of the LORD" (Jonah 2:9, KJV). The doctrines of grace are a fundamental reminder of that truth that from the very beginning to the end 'salvation belongs to the Lord' (Jonah 2:9).[^12]
 
 Each of the five points has its own ground in Scripture. First, total depravity: "the carnal mind is enmity against God: for it is not subject to the law of God, neither indeed can be. So then they that are in the flesh cannot please God" (Romans 8:7-8, KJV). The problem is not merely that man does not submit but that he cannot. Second, unconditional election: God "hath chosen us in him before the foundation of the world, that we should be holy... according to the good pleasure of his will" (Ephesians 1:4-5, KJV). We were chosen *that* we should be holy, not *because* God foresaw that we would be. Third, particular redemption: "I lay down my life for the sheep" (John 10:15, KJV). Fourth, effectual grace: "All that the Father giveth me shall come to me" (John 6:37, KJV). Our Lord does not say that they *may* come but that they *shall*. Finally, the perseverance of the saints: "they shall never perish, neither shall any man pluck them out of my hand" (John 10:28, KJV).
 
@@ -96,9 +66,7 @@ Horton summarizes them when he writes,
 
 > "Total depravity: Our bondage to sin in Adam is complete in its extensiveness... Unconditional election: Out of his lavish grace, the Father chose out of the fallen race a people... Particular redemption: Christ’s death is sufficient for the whole world, but secured the redemption of the elect... Effectual grace: The Holy Spirit unites sinners to Christ... Perseverance of the saints: All of those chosen, redeemed, and regenerated will be given the gift of persevering faith..."[^13]
 
-Behind this salvation stands God's decree. John Calvin writes,
-
-> "We call predestination God’s eternal decree, by which he compacted with himself what he willed to become of each man. For all are not created in equal condition; rather, eternal life is foreordained for some, eternal damnation for others."[^14]
+Behind this salvation stands God's decree. In theology, this is called *predestination*. It is "God’s eternal decree, by which he compacted with himself what he willed to become of each man. For all are not created in equal condition; rather, eternal life is foreordained for some, eternal damnation for others."[^14]
 
 The Canons of Dort likewise confess,
 
@@ -116,9 +84,7 @@ How about [human responsibility](/blog/sovereignty-and-responsibility)? Shall we
 
 > "Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain." (Acts 2:23, KJV)
 
-In one sentence, Peter affirms both. The cross was according to God's determinate counsel, and the hands that crucified our Lord were *wicked* hands. Horton writes,
-
-> "Although humans are held responsible for their wicked acts in Jesus’ crucifixion, he was 'delivered up according to the definite plan and foreknowledge of God' (Acts 2:23; Acts 4:27–28)."[^18]
+In one sentence, Peter affirms both. The cross was according to God's determinate counsel, and the hands that crucified our Lord were *wicked* hands. There is no contradiction here. Humans are still held responsible for their wicked acts in Jesus’ crucifixion, while at the same time he was 'delivered up according to the definite plan and foreknowledge of God' (Acts 2:23; Acts 4:27–28)."[^18]
 
 We find the same in the story of Joseph: "ye thought evil against me; but God meant it unto good" (Genesis 50:20, KJV). There is one act with two intentions, the brothers' evil and God's good. Boettner writes,
 
