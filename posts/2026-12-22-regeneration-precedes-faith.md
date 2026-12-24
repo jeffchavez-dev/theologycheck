@@ -13,11 +13,11 @@ author: "Jeff Chavez"
 >
 > — John 20:30-31
 
-“Regeneration Precedes Faith” (RPF)[^1] captures what the Bible teaches about God’s supernatural and effectual grace upon the hearts of sinners so that they may believe in Christ to the saving of their souls. RPF simply means that faith is a gift of God.[^2] This statement seriously takes the fact that “It is the Spirit who gives life. The flesh is no help at all (John 6:33).” Therefore, “Believing is the consequence of the new birth.”[^3] It also presupposes man’s [inability to believe in Christ](/blog/does-obligation-imply-ability) since he is radically depraved, unwilling, and unable to come to Christ (Romans 8:7-8).[^4] R.C. Sproul advances its importance,
+“Regeneration Precedes Faith” (RPF)[^1] captures what the Bible teaches about God’s supernatural and effectual grace upon the hearts of sinners so that they may believe in Christ to the saving of their souls. RPF simply means that faith is a gift of God.[^2] This statement seriously takes the fact that “It is the Spirit who gives life. The flesh is no help at all (John 6:63).” Therefore, “Believing is the consequence of the new birth.”[^3] It also presupposes man’s [inability to believe in Christ](/blog/does-obligation-imply-ability) since he is radically depraved, unwilling, and unable to come to Christ (Romans 8:7-8).[^4] R.C. Sproul advances its importance,
 
 > When speaking of the order of salvation (ordo salutis), Reformed theology always and everywhere insists that regeneration precedes faith. Regeneration precedes faith because it is a necessary condition for faith. Indeed, it is the sine qua non of faith. It is important to understand, however, that the order of salvation refers to a logical order, not necessarily a temporal order. [^5]
 
-Our confession, the 1689 LBCF, beautifully captures this truth under the heading “On Effectual Calling” (cp. 10), which interestingly comes before the chapter on Saving Faith (cp. 14)
+Our confession, the 1689 LBCF, beautifully captures this truth under the heading “On Effectual Calling” (cp. 10), which interestingly comes before the chapter on Saving Faith (cp. 14).
 
 > Those whom God hath predestinated unto life, He is pleased in His appointed, and accepted time, effectually to call, by His Word and Spirit, out of that state of sin and death in which they are by nature, to grace and salvation by Jesus Christ; *enlightening their minds spiritually and savingly to understand the things of God*; taking away their heart of stone, and giving to them a heart of flesh; renewing their wills, and by His almighty power determining them to that which is good, and effectually drawing them to Jesus Christ; yet so as they come most freely, being made willing by His grace. (emphasis mine)
 
@@ -46,15 +46,15 @@ This study note from the NET Study Bible is insightful,
 
 > In light of all this evidence it seems best to say that the author wrote with a dual purpose: (1) to witness to unbelievers concerning Jesus, in order that they come to believe in him and have eternal life; and (2) to strengthen the faith of believers, by deepening and expanding their understanding of who Jesus is. (Bible Arc, emphasis mine)
 
-So John has a dual purpose in writing this: for the believers and unbelievers. We must be careful to argue that the author exclusively writes for the believers to support our claim that the “believing ones” have life in Christ.
+So John has a dual purpose in writing this: for the believers and unbelievers. We must be careful not to argue that the author exclusively writes for the believers to support our claim that the “believing ones” have life in Christ.
 
 This gospel is written with the purpose that they may believe (in Greek, it is “*hina*” clause plus the subjunctive mood, which indicates the purpose). This is similar to John 3:16, where the “hina” clause is used to indicate the clear intention or purpose of the sending of the Son.
 
 The next clause “and that by believing” is another “hina” clause, adding or expounding the result of believing, i.e. that they may have eternal life. The “believing” in this clause is not “continuous”, it is a participle of manner. It states the means to obtain “life.” For the unbelievers, faith is the means for them to be united to Christ. For the believers, John strengthened the fact that faith united them with Christ who is Himself Eternal Life.
 
-Nevertheless, it doesn’t negate RPF. It simply states the phenomenological aspect of salvation (man’s view) which is consistent with the language of the Scriptures (John 5:39-40, 6:47, 3:16). It’s all that we can perceive. We can only know that a man is born again once he puts his faith in Christ evidenced by his fruit (John 3:3-8). There’s no use to assert that the word *believe* is the same word used in Acts 16:31, as if Calvism denies the truth that we call sinners to believe in Christ that they may be saved.
+Nevertheless, it doesn’t negate RPF. It simply states the phenomenological aspect of salvation (man’s view) which is consistent with the language of the Scriptures (John 5:39-40, 6:47, 3:16). It’s all that we can perceive. We can only know that a man is born again once he puts his faith in Christ evidenced by his fruit (John 3:3-8). There’s no use to assert that the word *believe* is the same word used in Acts 16:31, as if Calvinism denies the truth that we call sinners to believe in Christ that they may be saved.
 
-This verse would only negate the reformed axiom (RPF) if they can show that “life” here equals regeneration or born-again experience which is the initial implantation of the principle of life in a dead soul by the work of the Spirit (John 3, Ezek 36:25-27, Ezel 37, etc). I think it is “salvation in general” that is promised to those who believe (1 John 2:25), which begins at the moment that we “know” Christ (John 17:5), and the end of knowing Christ (Romans 6:23).[^9]
+This verse would only negate the reformed axiom (RPF) if they can show that “life” here equals regeneration or born-again experience which is the initial implantation of the principle of life in a dead soul by the work of the Spirit (John 3, Ezek 36:25-27, Ezek 37, etc). I think it is “salvation in general” that is promised to those who believe (1 John 2:25), which begins at the moment that we “know” Christ (John 17:5), and the end of knowing Christ (Romans 6:23).[^9]
 
 John Gill has a helpful and straightforward note on this since the focus of the passage is the Object of faith from whom we receive life as those who believe are united with Him,
 
@@ -70,13 +70,13 @@ SOLI DEO GLORIA!
 
 [^1]: Beeke, J., Jones, M. A Puritan Theology. 463-4. “The Puritan theology of regeneration completed the Reformed conception of what it means to be a Christian. Along the way, the Puritans sought to distinguish various aspects of regeneration, including the initial quickening of the sinner, previously dead in trespasses and sins; his conversion to God, including faith and repentance; and subsequently, the daily renewing of his life in the process of sanctification. The Reformers used the term “regeneration” in all these senses, not just in the narrowest sense of being identified only as the moment of new birth when a sinner is transferred from self-made darkness into God’s marvelous light.”
 
-[^2]: Shrock, David. Regeneration Precedes Faith: Six Passages in Paul That Prove Faith is a Gift, [https://davidschrock.com/2021/11/24/regeneration-precedes-faith-six-passages-in-paul-that-prove-faith-is-a-gift/](https://davidschrock.com/2021/11/24/regeneration-precedes-faith-six-passages-in-paul-that-prove-faith-is-a-gift/)
+[^2]: Schrock, David. Regeneration Precedes Faith: Six Passages in Paul That Prove Faith is a Gift, [https://davidschrock.com/2021/11/24/regeneration-precedes-faith-six-passages-in-paul-that-prove-faith-is-a-gift/](https://davidschrock.com/2021/11/24/regeneration-precedes-faith-six-passages-in-paul-that-prove-faith-is-a-gift/)
 
 [^3]: John Bunyan, as quoted by Allen Nelson in Bunyan, Belief, and the New Birth: Why Regeneration Precedes Faith, [https://founders.org/articles/bunyan-belief-and-the-new-birth-why-regeneration-precedes-faith/](https://founders.org/articles/bunyan-belief-and-the-new-birth-why-regeneration-precedes-faith/).
 
-[^4]: Check our blog on this doctrine here: [The Total Depravity of Man](https://hgcbcc.com/2021/11/11/the-total-depravity-of-man-2/) 2.
+[^4]: Check our blog on this doctrine here: [The Total Depravity of Man](https://hgcbcc.com/2021/11/11/the-total-depravity-of-man-2/).
 
-[^5]: Sproul, R.C. What is Reformed Theology, 226
+[^5]: Sproul, R.C. What is Reformed Theology, 226.
 
 [^6]: Hendryx, John. Jesus Teaches that Regeneration Precedes Faith. [https://www.monergism.com/thethreshold/articles/onsite/newbirth2.html](https://www.monergism.com/thethreshold/articles/onsite/newbirth2.html)
 
@@ -88,4 +88,4 @@ SOLI DEO GLORIA!
 
 [^10]: The reader is invited to read Matthew Barrett’s DOES REGENERATION PRECEDE FAITH IN 1 JOHN? [https://midamerica.edu/uploads/files/pdf/journal/01-barrettjournal2012.pdf](https://midamerica.edu/uploads/files/pdf/journal/01-barrettjournal2012.pdf)
 
-[^11]: Murray, John. Redemption: Accomplished and Applied. 108
+[^11]: Murray, John. Redemption: Accomplished and Applied. 108.
