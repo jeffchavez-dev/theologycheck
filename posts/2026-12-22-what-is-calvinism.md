@@ -5,10 +5,11 @@ excerpt: "Calvinism, often called the doctrines of grace, confesses that salvati
 tags:
   - "Reformed"
   - "Soteriology"
+  - "Calvinism"
 dropCapParagraph: 1
 author: "Jeff Chavez"
 updatedAt: "2026-12-24"
-updateCount: 2
+updateCount: 3
 ---
 
 I recently attended an event where someone asked the speaker whether he believes in Calvinism or Arminianism. In response, the speaker said that the biblical data shows God's sovereignty in the saving of sinners, and he also affirmed that regeneration precedes faith. Yet he did not directly say which of the two he affirms. So I nudged the one who asked and said something like, "So, the speaker is a Calvinist." To this he replied, "It should be balanced." That reply left me asking: can we really balance Calvinism and Arminianism? To answer this, let us first ask what Calvinism is and what its key tenets are.
@@ -17,11 +18,11 @@ Calvinism, often called the "doctrines of grace," is a soteriological and theolo
 
 ## The Definition of Calvinism
 
-Before we hear the theologians, let us hear the Apostle:
+You can find the primary teaching of Calvinism in the words of the Apostle Paul:
 
 > "For of him, and through him, and to him, are all things: to whom be glory for ever. Amen." (Romans 11:36, KJV)
 
-Paul closes his treatment of election and mercy not with a puzzle to be solved but with praise. All things are *of* God as their source, *through* Him as their cause, and *to* Him as their end. This includes the salvation of sinners. Calvinism, at its heart, is nothing more than taking this verse with full seriousness.
+Note that Paul closes his treatment of election and mercy not with a puzzle to be solved but with praise. All things are *of* God as their source, *through* Him as their cause, and *to* Him as their end. This includes the salvation of sinners. Calvinism, at its heart, is nothing more than taking this verse with full seriousness.
 
 I think it is best to let the theologians speak for themselves. B. B. Warfield writes,
 
@@ -43,7 +44,7 @@ Calvinism is Reformed in that it wholeheartedly embraces *Soli Deo Gloria*.
 
 ## Monergism and Synergism
 
-The dividing line is found in the question of who works in salvation. Our Lord Himself answers it:
+The dividing line is found in the question of who works in salvation. When I was a Bible Baptist, there was a song that we sang that I now see doesn't line up with the Scriptures' testimony. The line was "Ours is the first step, the next is Christ's." Is this true? Our Lord Himself answers it:
 
 > "No man can come to me, except the Father which hath sent me draw him: and I will raise him up at the last day." (John 6:44, KJV)
 
@@ -75,6 +76,8 @@ Does monergism, then, violate the will of man? God forbid! Sproul writes,
 
 > "The monergistic regeneration of Reformed theology, however, does not violate the sinner’s will. Indeed it is a change of the sinner’s will wrought by the sovereign agency of God. It is precisely this work of God that liberates the sinner from slavery."[^10]
 
+The point is, our salvation does not hinge on our decision or the sinner's prayer. God Himself makes us willing to come to Him with a changed heart and humble will to embrace Christ as Savior.  
+
 Here we see that there is no need to balance Calvinism and Arminianism since,
 
 > "One says that man and God have to cooperate in salvation (Arminianism), while the other says salvation is a gift of God (Calvinism). They cannot both be correct."[^11]
@@ -83,7 +86,7 @@ Calvinism and Arminianism cannot be fully synthesized because one system attribu
 
 ## The Five Points and the Doctrines of Grace
 
-The key text here is as short as it is sweeping: "Salvation is of the LORD" (Jonah 2:9, KJV). Wright reminds us of where the five points lead when he writes,
+The key text here is found in the words of Jonah inside the belly of the fish: "Salvation is of the LORD" (Jonah 2:9, KJV). Wright reminds us of where the five points lead when he writes,
 
 > "The five points supremely remind us that from beginning to end 'salvation belongs to the Lord' (Jonah 2:9)."[^12]
 
@@ -93,7 +96,7 @@ Horton summarizes them when he writes,
 
 > "Total depravity: Our bondage to sin in Adam is complete in its extensiveness... Unconditional election: Out of his lavish grace, the Father chose out of the fallen race a people... Particular redemption: Christ’s death is sufficient for the whole world, but secured the redemption of the elect... Effectual grace: The Holy Spirit unites sinners to Christ... Perseverance of the saints: All of those chosen, redeemed, and regenerated will be given the gift of persevering faith..."[^13]
 
-Behind this salvation stands the [decree of God](/blog/the-difficult-doctrine-of-reprobation). John Calvin writes,
+Behind this salvation stands God's decree. John Calvin writes,
 
 > "We call predestination God’s eternal decree, by which he compacted with himself what he willed to become of each man. For all are not created in equal condition; rather, eternal life is foreordained for some, eternal damnation for others."[^14]
 
@@ -113,7 +116,7 @@ How about [human responsibility](/blog/sovereignty-and-responsibility)? Shall we
 
 > "Him, being delivered by the determinate counsel and foreknowledge of God, ye have taken, and by wicked hands have crucified and slain." (Acts 2:23, KJV)
 
-In one sentence Peter affirms both. The cross was according to God's determinate counsel, and the hands that crucified our Lord were *wicked* hands. Horton writes,
+In one sentence, Peter affirms both. The cross was according to God's determinate counsel, and the hands that crucified our Lord were *wicked* hands. Horton writes,
 
 > "Although humans are held responsible for their wicked acts in Jesus’ crucifixion, he was 'delivered up according to the definite plan and foreknowledge of God' (Acts 2:23; Acts 4:27–28)."[^18]
 
@@ -177,7 +180,7 @@ Soli Deo Gloria!
 
 [^14]: John Calvin, *Institutes of the Christian Religion*, trans. Henry Beveridge (Grand Rapids, MI: Wm. B. Eerdmans Publishing Company, 1989), 3.21.5.
 
-[^15]: Canons of Dort, First Head of Doctrine, Article 9.
+[^15]: Canons of Dort, First Head of Doctrine, Article 9. I highly recommend reading the entire Canons to have a better grasp of what Calvinism affirms and denies. Read and download it here: [The Canons of Dort](https://www.chapellibrary.org/book/codo/canons-of-dort-the)
 
 [^16]: Loraine Boettner, *The Reformed Doctrine of Predestination* (Philadelphia: Presbyterian and Reformed Publishing Company, 1932).
 
