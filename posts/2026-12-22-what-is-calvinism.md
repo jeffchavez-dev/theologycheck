@@ -1,6 +1,6 @@
 ---
 title: "What is Calvinism?"
-date: "2026-12-22"
+date: "2026-12-21"
 excerpt: "Calvinism, often called the doctrines of grace, confesses that salvation is entirely the work of God from beginning to end."
 tags:
   - "Reformed"
