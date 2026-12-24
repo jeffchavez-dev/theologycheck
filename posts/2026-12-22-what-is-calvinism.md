@@ -9,7 +9,7 @@ draft: true
 author: "Jeff Chavez"
 ---
 
-I recently attended an event where a question was asked whether the speaker believe in Calvinism or Arminianism. The speaker answered that the Biblical data shows God's sovereignty over the saving of the sinners since he also affirmed that regeneration precedes faith. But he didn't directly say whether he affirm Calvinism or Arminianism. I nugged the questioner saying something like, "So, the speaker is a Calvinist." The questioner responded, "It should be balanced." Can we really balance Calvinism and Arminianism? Let's first ask what is Calvinism and its key tenets then answer this question along the way.
+I recently attended an event where a question was asked whether the speaker believes in Calvinism or Arminianism. The speaker answered that the Biblical data shows God's sovereignty over the saving of the sinners, and he also affirmed that regeneration precedes faith. But he didn't directly say whether he affirms Calvinism or Arminianism. I nudged the questioner saying something like, "So, the speaker is a Calvinist." The questioner responded, "It should be balanced." Can we really balance Calvinism and Arminianism? Let's first ask what Calvinism is and what its key tenets are, then answer this question along the way.
 
 First, what is Calvinism? Often called the "doctrines of grace," it is a soteriological and theological framework centered on the absolute sovereignty of God, the total inability of fallen humanity, and the monergistic work of divine redemption.
 
@@ -37,7 +37,7 @@ Indeed, [to hold these doctrines](/blog/what-is-a-true-calvinist) is to rejoice 
 
 > "Calvinism is an attempt to delight in what God delights in, namely, his sovereign glory."[^4]
 
-Calvinism is Reformed in that it wholeheartedly embrace *Soli Deo Gloria*.
+Calvinism is Reformed in that it wholeheartedly embraces *Soli Deo Gloria*.
 
 ## Monergism and Synergism
 
@@ -77,7 +77,7 @@ Here we see that there is no need to balance Calvinism and Arminianism since,
 
 > "One says that man and God have to cooperate in salvation (Arminianism), while the other says salvation is a gift of God (Calvinism). They cannot both be correct."[^11]
 
-Calvinism and Arminianism cannot be fully synthesized because one system attributes salvation entirely to God's monergistic grace, while the other makes salvation contingent upon synergistic human choice
+Calvinism and Arminianism cannot be fully synthesized because one system attributes salvation entirely to God's monergistic grace, while the other makes salvation contingent upon synergistic human choice.
 
 ## The Five Points and the Doctrines of Grace
 
@@ -143,7 +143,7 @@ Indeed, he writes that compatibilism, "the truth that God is completely sovereig
 
 Calvinists do not highlight divine sovereignty at the expense of human responsibility. We are fully responsible for our sins, decisions, and actions. Yet, nothing takes place apart from God's sovereign will.
 
-Let us be clear about this: salvation is entirely the work of God from beginning to end. The sinner is responsible, God is sovereign, and all the glory belongs to Him alone. Let us firmly confess as the Psalmist said, Psalms 115:1 — Not unto us, O LORD, not unto us, but unto thy name give glory, for thy mercy, and for thy truth’s sake.
+Let us be clear about this: salvation is entirely the work of God from beginning to end. The sinner is responsible, God is sovereign, and all the glory belongs to Him alone. Let us firmly confess as the Psalmist said, Psalm 115:1 — Not unto us, O LORD, not unto us, but unto thy name give glory, for thy mercy, and for thy truth’s sake.
 
 Soli Deo Gloria!
 
