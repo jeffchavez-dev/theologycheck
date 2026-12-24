@@ -5,8 +5,9 @@ excerpt: "\"Regeneration Precedes Faith\" captures what the Bible teaches about 
 tags:
   - "Reformed"
   - "Soteriology"
-draft: true
 author: "Jeff Chavez"
+updatedAt: "2026-12-24"
+updateCount: 1
 ---
 
 > Now Jesus did many other signs in the presence of the disciples, which are not written in this book. But these are written so that you may believe that Jesus is the Christ, the Son of God, and that by believing you may have life in his name.
