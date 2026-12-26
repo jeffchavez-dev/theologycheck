@@ -19,7 +19,7 @@ The Sovereignty of God I: God and the Cosmos
 
 > [Pink’s Foreword to the second edition of his book in 1921] We must *“stress that side of the Truth which in these days is almost universally neglected… The fact is that those who undertake to expound the Responsibility of man are the very ones who have lost ‘the balance of Truth’ by ignoring, very largely, the Sovereignty of God. It is perfectly right to insist on the responsibility of man, but what of God?—has He no claims, no rights! A hundred such works as this are needed, ten thousand sermons would have to be preached throughout the land on this subject, if the ‘balance of Truth’ is to be regained.”*
 
-**Point:** The aim of this is study is to understand God’s absolute sovereignty over all things, and in His creation in particular, towards a greater appreciation of who God is and greater love to the LORD and King of our salvation.
+**Point:** The aim of this study is is to understand God’s absolute sovereignty over all things, and in His creation in particular, towards a greater appreciation of who God is and greater love to the LORD and King of our salvation.
 
 This also serves as the foundation for our understanding of God’s sovereignty and human responsibility (Part 2).
 
@@ -63,9 +63,9 @@ Because God is tri-personal, His sovereign control is not impersonal or mechanic
 
 > God’s sovereignty is the marrow (*The inmost, choicest, or essential part)* of doctrinal Calvinism—provided we understand that this sovereignty is not arbitrary but is the sovereignty of the God and Father of our Lord Jesus Christ.
 >
-> *Joel Beeke (p..40)*
+> *Joel Beeke (p. 40)*
 
-This point is very important. Sometimes we are unable to take comfort in God’s sovereign because we separate it from God’s personhood. Our sovereign God is also our supreme and loving Father.
+This point is very important. Sometimes we are unable to take comfort in God’s sovereignty because we separate it from God’s personhood. Our sovereign God is also our supreme and loving Father.
 
 To say that God is sovereign is to declare that He is the “Only Potentate, the King of kings, and Lord of lords” (1 Tim. 6:15).  
 God *“is free and independent of any force outside Himself to accomplish His purposes; that He knows the end from the beginning; that He creates, sustains, governs, and directs all things; and that His marvelous design will be fully and perfectly manifest at the end of the ages.”* (Beeke, p. 39)  
@@ -77,7 +77,7 @@ God is sovereign in His *Decree, Creation, and Providence*.
 
 #### Sovereign in Decree (more on the next blog)
 
-*In the working power of God, the Decreed of God obtains the first place; because this manner of working, being most perfect of all, chiefly agrees to the Divine Nature. The Decree of God is his determinate purpose of effecting all things by His almighty power and according to His will* (Eph 1:11). – Ames 1.7.1-2
+*In the working power of God, the Decree of God obtains the first place; because this manner of working, being most perfect of all, chiefly agrees to the Divine Nature. The Decree of God is his determinate purpose of effecting all things by His almighty power and according to His will* (Eph 1:11). – Ames 1.7.1-2
 
 #### Sovereign in Creation
 

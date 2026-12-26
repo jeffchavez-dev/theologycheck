@@ -95,7 +95,7 @@ The Baptist Catechism, Question #14 What are God’s works of providence? God’
 
 God’s providence is his watchful, effective, active, ceaseless, total, detailed, personal, loving, wise, and holy governing of this world. – David Calhoun, “Lesson 6, The Doctrine of Providence” (lecture at Covenant Theological Seminary, St. Louis, Missouri, 2006).
 
-*Issue:* Why should we pray if God already decreed and comprehensively govern and control all things?
+*Issue:* Why should we pray if God already decreed and comprehensively governs and controls all things?
 
 *Answer:* We respond to the issue above with a question: *Since God is sovereign, why should we not pray?* If we are not certain that God can accomplish His will, why should we still pray? The providence is the groundwork or foundation of prayer. It is the reason to pray.
 
@@ -193,4 +193,4 @@ To God be the glory!
 
 ---
 
-References: Calvin, Institutes of the Christian Religion (Beveridge and Battle’s Translation); John Calvin’s Commentaries on Psalms, Ephesians, 1 Timothy; Joel Beeke, Taking Hold of God – John Calvin on Prayer as Communion with God; Rushdoony, Systematic Theology Vol 1; Gunry & Jowes, Four Views: Divine Providence; Bunyan, Prayer.
+References: Calvin, Institutes of the Christian Religion (Beveridge and Battle’s Translation); John Calvin’s Commentaries on Psalms, Ephesians, 1 Timothy; Joel Beeke, Taking Hold of God – John Calvin on Prayer as Communion with God; Rushdoony, Systematic Theology Vol 1; Gundry & Jowers, Four Views: Divine Providence; Bunyan, Prayer.

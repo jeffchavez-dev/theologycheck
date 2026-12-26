@@ -66,7 +66,7 @@ The language of our confession rejects a certain form of free will and affirms a
 
 1. We must exclude every form of boasting and promote humility: (1 Corinthians 4:7).
 
-> Gods Will depends not upon the Creatures will: For when he speaks of a new Heart, he doth not say, If the Creature will be willing he shall have it; but he speaks like a Monarch, I WILL take away the Heart of Stone, I will give a Heart of Flesh; I will put my Spirit within them: and will cause them to walk in my Statutes. I wait not the Creatures motion till he be willing, but I will make him willing, in my working all things after the Counsel of my own Will.” (Collins 1690: 9)
+> “Gods Will depends not upon the Creatures will: For when he speaks of a new Heart, he doth not say, If the Creature will be willing he shall have it; but he speaks like a Monarch, I WILL take away the Heart of Stone, I will give a Heart of Flesh; I will put my Spirit within them: and will cause them to walk in my Statutes. I wait not the Creatures motion till he be willing, but I will make him willing, in my working all things after the Counsel of my own Will.” (Collins 1690: 9)
 
 2. Let’s be patient and be assured of God’s purpose in our suffering (1 Peter 5:6-7)
 
