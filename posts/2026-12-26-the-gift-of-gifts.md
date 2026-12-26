@@ -5,10 +5,9 @@ excerpt: "What do we look forward to the most every Christmas season? It is a da
 tags:
   - "Devotional"
   - "Soteriology"
-draft: true
 author: "Jeff Chavez"
 updatedAt: "2026-12-26"
-updateCount: 2
+updateCount: 3
 ---
 
 What do we look forward to the most every Christmas season? It is a season of giving. But why do we give at all?
