@@ -7,6 +7,8 @@ tags:
   - "Soteriology"
 draft: true
 author: "Jeff Chavez"
+updatedAt: "2026-12-26"
+updateCount: 1
 ---
 
 What do we look forward to the most every Christmas season? It is a season of giving. But why do we give at all?
@@ -27,6 +29,9 @@ Second, He is the giver of all things.
 
 > "God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; neither is worshipped with men’s hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things." (Acts 17:24-25, KJV)
 
+God, who is the fountain of all good, generously gives us all things for our good. Thomas Aquinas states, 
+"Hence God does not wish to communicate His goodness for any gain that may accrue to Himself thereby, but simply because the mere communication befits Him as the fountain of goodness." FN: Aquinas, Thomas. *Of God and His Creatures: An Annotated Translation of the Summa Contra Gentiles of Saint Thomas Aquinas*. Translated by Joseph Rickaby. London: Burns and Oates, 1905.
+
 He is the one who gave us life, and this includes our daily needs. Every life is truly a gift. Nevertheless, the kindness of God did not end here. His generosity is fully displayed in the giving of His Son.
 
 ## The Son Is the Gift
@@ -41,14 +46,16 @@ Indeed, God has given what we truly need. The Son is Himself God. We are not wor
 
 > "But as many as received him, to them gave he power to become the sons of God, even to them that believe on his name: which were born, not of blood, nor of the will of the flesh, nor of the will of man, but of God. And the Word was made flesh, and dwelt among us, (and we beheld his glory, the glory as of the only begotten of the Father,) full of grace and truth." (John 1:12-14, KJV)
 
-Paul David Tripp writes,
+Paul David Tripp captured this beautifully,
 
 > "God's generosity reached its crescendo with the gift of Jesus. Every gift He had given pointed to this final gift. In this gift, we get forgiveness, reconciliation, and the transformation of our hearts. In all of God's giving, there is no gift like Jesus."[^1]
 
 Let us not forget the reason why Christ came. Jesus did not only [take on flesh](/blog/incarnation-neither-subtraction-nor-addition). He died and rose again so that whoever believes in Him may have everlasting life.
 
-We all have things that we wish to receive every Christmas, do we not? A thirteenth month pay, and the like. But let us give thanks for the riches of the generosity of God, who gave us life and who gives everlasting life through His Son.
+We all have things that we wish to receive every Christmas, do we not? A thirteenth month pay, new house, new car, new family member, and the like. But let us give thanks for the riches of the generosity of God, who gave us life and who gives everlasting life through His Son.
 
 Soli Deo Gloria!
+
+Note: I shared this during our Christmas family devotion.
 
 [^1]: Paul David Tripp, *Everyday Gospel: Christmas Devotional*, December 21.
