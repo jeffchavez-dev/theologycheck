@@ -8,7 +8,7 @@ tags:
 draft: true
 author: "Jeff Chavez"
 updatedAt: "2026-12-26"
-updateCount: 1
+updateCount: 2
 ---
 
 What do we look forward to the most every Christmas season? It is a season of giving. But why do we give at all?
@@ -50,9 +50,9 @@ Paul David Tripp captured this beautifully,
 
 > "God's generosity reached its crescendo with the gift of Jesus. Every gift He had given pointed to this final gift. In this gift, we get forgiveness, reconciliation, and the transformation of our hearts. In all of God's giving, there is no gift like Jesus."[^1]
 
-Let us not forget the reason why Christ came. Jesus did not only [take on flesh](/blog/incarnation-neither-subtraction-nor-addition). He died and rose again so that whoever believes in Him may have everlasting life.
+Let us not forget the reason why Christ came. Jesus did not only [take on flesh](/blog/incarnation-neither-subtraction-nor-addition). He died and rose again so that whoever believes in Him may have everlasting life. Christmas is not about us receiving gifts but about the good and generous God who gives the greatest gift of all, Jesus Christ, the Son of God. 
 
-We all have things that we wish to receive every Christmas, do we not? A thirteenth month pay, new house, new car, new family member, and the like. But let us give thanks for the riches of the generosity of God, who gave us life and who gives everlasting life through His Son.
+We all have things that we wish to receive every Christmas, do we not? A thirteenth month pay, new house, new car, new family member, and the like. But let us give thanks for the riches of the generosity of God, who gave us life and who gives everlasting life through His Son, and in the life to come, beholding Him face to face. 
 
 Soli Deo Gloria!
 
