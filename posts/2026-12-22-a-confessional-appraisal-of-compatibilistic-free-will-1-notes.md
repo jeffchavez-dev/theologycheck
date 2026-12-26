@@ -10,6 +10,8 @@ draft: true
 author: "Jeff Chavez"
 ---
 
+*The two parts of these lecture notes are available as one paper on [Academia](https://www.academia.edu/184893073/A_Confessional_Appraisal_of_Compatibilistic_Free_Will).*
+
 *Part 1: Grounded in Robust Confessionalism*  
 *I delivered this lecture held on October 18, 2025, at the Theotalk of the Association of Reformed Baptist Churches, Calabarzon*.
 
