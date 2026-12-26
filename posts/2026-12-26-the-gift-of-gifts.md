@@ -29,8 +29,9 @@ Second, He is the giver of all things.
 
 > "God that made the world and all things therein, seeing that he is Lord of heaven and earth, dwelleth not in temples made with hands; neither is worshipped with men’s hands, as though he needed any thing, seeing he giveth to all life, and breath, and all things." (Acts 17:24-25, KJV)
 
-God, who is the fountain of all good, generously gives us all things for our good. Thomas Aquinas states, 
-"Hence God does not wish to communicate His goodness for any gain that may accrue to Himself thereby, but simply because the mere communication befits Him as the fountain of goodness." FN: Aquinas, Thomas. *Of God and His Creatures: An Annotated Translation of the Summa Contra Gentiles of Saint Thomas Aquinas*. Translated by Joseph Rickaby. London: Burns and Oates, 1905.
+God, who is the fountain of all good, generously gives us all things for our good. Thomas Aquinas states,
+
+> "Hence God does not wish to communicate His goodness for any gain that may accrue to Himself thereby, but simply because the mere communication befits Him as the fountain of goodness."[^1]
 
 He is the one who gave us life, and this includes our daily needs. Every life is truly a gift. Nevertheless, the kindness of God did not end here. His generosity is fully displayed in the giving of His Son.
 
@@ -48,14 +49,16 @@ Indeed, God has given what we truly need. The Son is Himself God. We are not wor
 
 Paul David Tripp captured this beautifully,
 
-> "God's generosity reached its crescendo with the gift of Jesus. Every gift He had given pointed to this final gift. In this gift, we get forgiveness, reconciliation, and the transformation of our hearts. In all of God's giving, there is no gift like Jesus."[^1]
+> "God's generosity reached its crescendo with the gift of Jesus. Every gift He had given pointed to this final gift. In this gift, we get forgiveness, reconciliation, and the transformation of our hearts. In all of God's giving, there is no gift like Jesus."[^2]
 
 Let us not forget the reason why Christ came. Jesus did not only [take on flesh](/blog/incarnation-neither-subtraction-nor-addition). He died and rose again so that whoever believes in Him may have everlasting life. Christmas is not about us receiving gifts but about the good and generous God who gives the greatest gift of all, Jesus Christ, the Son of God. 
 
-We all have things that we wish to receive every Christmas, do we not? A thirteenth month pay, new house, new car, new family member, and the like. But let us give thanks for the riches of the generosity of God, who gave us life and who gives everlasting life through His Son, and in the life to come, beholding Him face to face. 
+We all have things that we wish to receive every Christmas, do we not? A thirteenth month pay, new house, new car, new family member, and the like. But let us give thanks for the riches of the generosity of God, who gave us life and who gives everlasting life through His Son, and in the life to come, [beholding Him face to face](/blog/aquinas-beatific-vision). 
 
 Soli Deo Gloria!
 
 Note: I shared this during our Christmas family devotion.
 
-[^1]: Paul David Tripp, *Everyday Gospel: Christmas Devotional*, December 21.
+[^1]: Thomas Aquinas, *Of God and His Creatures: An Annotated Translation of the Summa Contra Gentiles of Saint Thomas Aquinas*, trans. Joseph Rickaby (London: Burns and Oates, 1905).
+
+[^2]: Paul David Tripp, *Everyday Gospel: Christmas Devotional*, December 21.
