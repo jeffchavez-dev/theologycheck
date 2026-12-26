@@ -13,7 +13,7 @@ What do we look forward to the most every Christmas season? It is a season of gi
 
 Our giving is a reflection of the giving of God the Father. We may not know it, or we may not have fully understood it. Let us then look at the Word of God.
 
-> "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life." (John 3:16, KJV)
+> "For God so loved the world, that he gave his only begotten Son, that whosoever believeth in him should not perish, but have everlasting life. For God sent not his Son into the world to condemn the world; but that the world through him might be saved. He that believeth on him is not condemned: but he that believeth not is condemned already, because he hath not believed in the name of the only begotten Son of God. And this is the condemnation, that light is come into the world, and men loved darkness rather than light, because their deeds were evil." (John 3:16-19, KJV)
 
 ## The Father Is the Giver
 
