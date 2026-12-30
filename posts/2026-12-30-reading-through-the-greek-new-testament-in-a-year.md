@@ -4,8 +4,10 @@ date: "2026-12-30"
 excerpt: "In order to improve our knowledge of the biblical language, reading is one of the most important habits."
 tags:
   - "Biblical Languages"
-draft: true
+dropCapParagraph: 1
 author: "Jeff Chavez"
+updatedAt: "2026-12-30"
+updateCount: 1
 ---
 
 In order to improve our knowledge of the [biblical language](/blog/reading-the-psalms-in-hebrew), reading is one of the most important habits. The "Read through Your Greek New Testament in a Year Moving from the Easiest Greek to the Most Difficult Greek" by Timothy Jones has greatly helped me improve my reading skills and familiarity with the Greek New Testament. Here's the reading list.[^1]
