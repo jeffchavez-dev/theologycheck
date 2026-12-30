@@ -1,12 +1,14 @@
 ---
 title: "Invoking the Presence of God’s Providence"
-date: "2026-12-22"
+date: "2026-12-18"
 excerpt: "Providence and prayer in John Calvin’s thought and writings."
 tags:
   - "Reformed"
   - "Devotional"
-draft: true
+dropCapParagraph: 2
 author: "Jeff Chavez"
+updatedAt: "2026-12-30"
+updateCount: 1
 ---
 
 This is the full lecture notes of the Reformed Talk on [Invoking the Presence of God’s Providence](https://fb.watch/jb-VhPKada/): Providence and Prayer in John Calvin’s Thought and Writings held on March 11, 2023, at Reformed Community of Life Church.
