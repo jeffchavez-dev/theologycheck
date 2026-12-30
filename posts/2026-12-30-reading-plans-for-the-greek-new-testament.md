@@ -1,11 +1,12 @@
 ---
 title: "Reading Plans for the Greek New Testament"
-date: "2026-12-30"
+date: "2025-01-01"
 excerpt: "This year, I plan to revive my fluency in Koine Greek."
 tags:
   - "Biblical Languages"
-draft: true
 author: "Jeff Chavez"
+updatedAt: "2026-12-30"
+updateCount: 1
 ---
 
 This year, I plan to revive my fluency in Koine Greek. I mean not just in parsing Greek words, but in picking up a Greek New Testament and reading it with delight. After all, the word of God is meant to be read that way and not merely to be decoded. And doing so in the original language is possible. So I searched and gathered the following reading plans that anyone who loves to read New Testament Greek can use.
