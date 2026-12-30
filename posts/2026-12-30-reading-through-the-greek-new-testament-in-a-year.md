@@ -12,7 +12,8 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 
 **[Open Timothy Paul Jones's one-year reading plan (PDF)](https://www.timothypauljones.com/wp-content/uploads/2022/12/GreekNewTestamentinOneYearTimothyPaulJones-8.33.57-AM.pdf)**
 
-## January
+<details class="month">
+<summary>January</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -48,7 +49,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 30 | 1 John 4 |
 | 31 | 1 John 5 |
 
-## February
+</details>
+
+<details class="month">
+<summary>February</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -82,7 +86,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 28 | Flex (Ps 21:2 LXX/22:1 English) |
 | 29 | Flex (Ps 21:7–9 LXX/22:6–8 English) |
 
-## March
+</details>
+
+<details class="month">
+<summary>March</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -118,7 +125,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 30 | Matthew 22:15–46 |
 | 31 | Matthew 23:1–12 |
 
-## April
+</details>
+
+<details class="month">
+<summary>April</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -153,7 +163,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 29 | Revelation 16 |
 | 30 | Revelation 17 |
 
-## May
+</details>
+
+<details class="month">
+<summary>May</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -189,7 +202,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 30 | Luke 13 |
 | 31 | Luke 14 |
 
-## June
+</details>
+
+<details class="month">
+<summary>June</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -224,7 +240,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 29 | Acts 9:1–35 |
 | 30 | Acts 9:36–43 |
 
-## July
+</details>
+
+<details class="month">
+<summary>July</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -260,7 +279,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 30 | 1 Corinthians 9 |
 | 31 | 1 Corinthians 10 |
 
-## August
+</details>
+
+<details class="month">
+<summary>August</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -296,7 +318,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 30 | Romans 15 |
 | 31 | Romans 16 |
 
-## September
+</details>
+
+<details class="month">
+<summary>September</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -331,7 +356,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 29 | Flex (Gen 15:1–3 LXX) |
 | 30 | Flex (Gen 15:4–6 LXX) |
 
-## October
+</details>
+
+<details class="month">
+<summary>October</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -367,7 +395,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 30 | Flex (Isaiah 6:9–10 LXX) |
 | 31 | Flex (Isaiah 6:11–13 LXX) |
 
-## November
+</details>
+
+<details class="month">
+<summary>November</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -402,7 +433,10 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 29 | Hebrews 2:1–4 |
 | 30 | Hebrews 2:5–18 |
 
-## December
+</details>
+
+<details class="month">
+<summary>December</summary>
 
 | Day | Reading |
 | --- | --- |
@@ -437,6 +471,8 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 | 29 | Flex (Ps 109:6 LXX/110:6 Eng) |
 | 30 | Flex (Ps 109:7 LXX/110:7 Eng) |
 | 31 | Flex |
+
+</details>
 
 For other options, see [Reading Plans for the Greek New Testament](/blog/reading-plans-for-the-greek-new-testament).
 

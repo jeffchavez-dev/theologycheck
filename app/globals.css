@@ -448,6 +448,10 @@ a { color: inherit; text-decoration: none; }
 .post-content th, .post-content td { border: 1px solid #d9cfc4; padding: 0.5rem 0.85rem; text-align: left; }
 .post-content th { background: #f0ebe3; font-weight: 600; color: #3a2e22; }
 .post-content tr:nth-child(even) td { background: #faf7f3; }
+/* Collapsible sections, e.g. monthly reading plans */
+.post-content details.month { border-bottom: 0.5px solid #c49a5a; }
+.post-content details.month summary { cursor: pointer; padding: 0.75rem 0; font-family: 'Cinzel', serif; font-weight: 700; color: #2a1a0e; }
+.post-content details.month table { margin-top: 0; }
 
 /* Full pull-quote card — only ❝¶ blockquotes wrapped in <div class="pull-quote"> */
 .post-content .pull-quote blockquote {
