@@ -6,8 +6,9 @@ tags:
   - "Reformed"
   - "Philosophy"
   - "Classical Theism"
-draft: true
 author: "Jeff Chavez"
+updatedAt: "2026-12-30"
+updateCount: 1
 ---
 
 If God determines all things, including human actions, are we left to think that God simply controls creatures without a will of their own? Does God’s sovereign control turn humans into robots or puppets? The refutation of the divine control argument, often referred to as the [“author of sin” charge](/blog/is-god-the-author-of-sin-yes-and-no) or the “divine controller argument,” primarily rests on demonstrating that divine determinism does not rule out human moral responsibility and that God’s mode of causation is different from human coercion.
