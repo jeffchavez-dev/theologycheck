@@ -476,4 +476,4 @@ In order to improve our knowledge of the [biblical language](/blog/reading-the-p
 
 For other options, see [Reading Plans for the Greek New Testament](/blog/reading-plans-for-the-greek-new-testament).
 
-[^1]: Jones, Tim. [*Read through Your Greek New Testament in a Year Moving from the Easiest Greek to the Most Difficult Greek*](https://www.timothypauljones.com/wp-content/uploads/2022/12/GreekNewTestamentinOneYearTimothyPaulJones-8.33.57-AM.pdf). TimothyPaulJones.com.
+[^1]: Jones, Timothy Paul. [*Read through Your Greek New Testament in a Year Moving from the Easiest Greek to the Most Difficult Greek*](https://www.timothypauljones.com/wp-content/uploads/2022/12/GreekNewTestamentinOneYearTimothyPaulJones-8.33.57-AM.pdf). TimothyPaulJones.com.
