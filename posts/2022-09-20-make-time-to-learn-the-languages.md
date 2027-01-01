@@ -25,7 +25,7 @@ Below are the Five Steps shared by Dr. Darryl in his video below that anyone can
    - Find ways how to mitigate those distractions.
 4. **Develop Right Habits**.
    - Review Vocabulary and Parsing (Do this during your available time throughout the day, during breaks, or waiting in line, etc).
-   - Learn New Materials. Go through paradigms and do some translation exercises. (Do this during the block of time you set aside.
+   - Learn New Materials. Go through paradigms and do some translation exercises. (Do this during the block of time you set aside.)
 5. **Chain hard things to establish habits.**
    - Take habits you already established and consciously modify them to make room for learning the language.
    - [Read Greek](/blog/reading-through-the-greek-new-testament-in-a-year) instead of reading newspapers, etc.

@@ -20,7 +20,7 @@ Five Reasons Why Biblical Languages are Essential
 2. The biblical languages are an essential part of ministerial training because we value teaching and preaching that is both biblical and original, fresh, and relevant.
 3. The biblical languages are an essential part of ministerial training because we have limited time.
 4. The biblical languages are essential to the seminary curriculum because they are the sap in the tree that nourishes the other disciplines.
-5. The biblical languages are essential to remain true to our heritage as Southern Baptists and specifically to the heritage of The Southern Baptist Theology Seminary, a seminary which is Trusted for Truth, a truth we know from the inspired Greek, Hebrew, and Aramaic words of Scripture.
+5. The biblical languages are essential to remain true to our heritage as Southern Baptists and specifically to the heritage of The Southern Baptist Theological Seminary, a seminary which is Trusted for Truth, a truth we know from the inspired Greek, Hebrew, and Aramaic words of Scripture.
 
 Four Challenges in Teaching the Biblical Languages to the Next Generation of Ministers
 

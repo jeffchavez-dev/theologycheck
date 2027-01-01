@@ -18,7 +18,7 @@ As I review and study the biblical languages, particularly Greek, one of my read
 >
 > *John Piper, Brothers, We Are Not Professionals, 100.*
 
-In Piper’s book, he tells a story about Heinrich Bitzer who is a banker, take note that he is not a preacher or pastor,. Here’s a quote from him.
+In Piper’s book, he tells a story about Heinrich Bitzer who is a banker, take note that he is not a preacher or pastor. Here’s a quote from him.
 
 > “The more a theologian detaches himself from the basic Hebrew and Greek text of Holy Scripture, the more he detaches himself from the source of real theology! And real theology is the foundation of a fruitful and blessed ministry.”
 >
@@ -35,4 +35,4 @@ References:
 - You can get a free copy of John Piper’s portion on Bitzer Was a Banker [here](https://www.uu.edu/centers/biblical/documents/piper/bitzer.pdf).
 - *Bitzer Was a Banker – Reasons to Learn Hebrew and Greek – Christ.net.au*. (n.d.). [http://Www.christ.net.au](http://Www.christ.net.au). Retrieved May 19, 2022, from [https://www.christ.net.au/bitzer.html](https://www.christ.net.au/bitzer.html)
 - Merkle, B. L., Plummer, R. L., & Mounce, W. D. (2017). *Greek for life : strategies for learning, retaining, and reviving New Testament Greek*. Baker Academic, A Division Of Baker Publishing Group.
-- John Piper, Brothers, We Are Not Professionals: A Plea to Pastors for Radical Ministry, updated and expanded ed. (Nashville: B&H, 2013),
+- John Piper, Brothers, We Are Not Professionals: A Plea to Pastors for Radical Ministry, updated and expanded ed. (Nashville: B&H, 2013).
