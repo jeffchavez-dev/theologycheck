@@ -8,7 +8,7 @@ tags:
 draft: true
 author: "Jeff Chavez"
 updatedAt: "2027-01-01"
-updateCount: 1
+updateCount: 2
 ---
 
 It is a new year for every one of us! Let 2027 be the year that you take up the biblical languages.
@@ -19,7 +19,7 @@ Benedict Pictet, in his chapter "Of the Perspicuity of the Scriptures," offers a
 
 I think Pictet is worth hearing slowly. Notice first the order. Pictet does not begin with grammar but with prayer. A man may parse every verb in the New Testament and yet remain a stranger to its Author.  Second, Pictet asks for a mind that is free from preconceived opinions, attached to the truth, and desirous of piety. The languages are not a weapon to force the text to say what we already wish it to say. How easy it is to appeal to "the Greek" in order to escape the plain meaning of a passage and sound like an expert! We study the original tongues so that we may submit to the text, and our aim is not merely to know more but to be more like Christ.
 
-Third comes the study of the original tongues. Pictet is careful here. It is not absolutely necessary to all, and I am certain that not everyone is gifted with the intellectual capacity to learn them. That's why I advocate learning them the natural way![^2] Yet they are necessary for those who have to instruct others primarily. How about you? You may not be a pastor. Even so, if God has given you the time and the opportunity, learn and master the languages!
+Third comes the study of the original tongues. Pictet is careful here. It is not absolutely necessary to all, and I am certain that not everyone is gifted with the intellectual capacity to learn them. That's why I advocate learning them the natural way![^2] Yet they are necessary for those who have to instruct others primarily. How about you? You may not be a pastor. Even so, if God has given you the time and the opportunity, learn and master the languages since the Old Testament is in Hebrew and the New Testament is in Greek and are *immediately inspired by God* (1689 LBCF 1.8)!
 
 ## Firsthand Access to the Text
 
@@ -49,11 +49,9 @@ Black's word "plumb" suits Pictet's picture well. A sailor lets down his line to
 
 Pictet speaks of the original tongues, in the plural. Let us not forget the Old Testament. In Psalm 1:2, the blessed man meditates in the law of the LORD day and night. The Hebrew verb is *hagah* (הָגָה), which carries the sense of muttering or murmuring. The same verb is used of a young lion growling over its prey (Isaiah 31:4) and of the moaning of a dove (Isaiah 38:14). The meditation of the blessed man, then, is no passing glance. He turns the Word over in his mouth as one who will not let it go. May that be our posture as we learn the language in which those words were given.
 
-I have written on this before. If you are still asking [whether the biblical languages are necessary in ministerial training](/blog/are-the-biblical-languages-necessary-in-ministerial-training), or [whether it is a waste of time to learn them](/blog/is-it-a-waste-of-time-to-learn-the-biblical-languages), I encourage you to read those posts. You may also be helped by these reminders to [make time to learn the languages](/blog/make-time-to-learn-the-languages) and to [study the biblical languages](/blog/study-the-biblical-languages) for the sake of the pulpit.
+So where shall you begin? Take a grammar, set a modest time each day, and do not walk alone. If you already have some Greek, here are [reading plans for the Greek New Testament](/blog/reading-plans-for-the-greek-new-testament). For the Old Testament, you may try [reading the Psalms in Hebrew](/blog/reading-the-psalms-in-hebrew).
 
-So where shall you begin? I would encourage a natural approach, informed by second language acquisition, over one that is primarily grammar and translation. Seek out much comprehensible input, set a modest time each day, and do not walk alone. If you already have some Greek, here are [reading plans for the Greek New Testament](/blog/reading-plans-for-the-greek-new-testament). For the Old Testament, you may try [reading the Psalms in Hebrew](/blog/reading-the-psalms-in-hebrew).
-
-Let us be clear about this: the languages do not replace prayer and piety, but those who would teach God's Word should labor to read it as it was given. I pray that the Spirit who gave the Word would grant us light as we study it this year.
+Let us be clear about this: the languages do not replace prayer and piety, but those who would teach God's Word should labor to read it as it was given. Coxe once wrote that it is to have a hard forehead to deny the usefulness of learning the languages for a minister. (FN: **Nehemiah Coxe**, *A Sermon Preached At The Ordination Of An Elder and Deacons* (1681), p. 42.) I pray that the Spirit who gave the Word would grant us light as we study it this year.
 
 Soli Deo Gloria!
 
