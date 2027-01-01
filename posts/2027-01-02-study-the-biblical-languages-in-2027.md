@@ -51,7 +51,7 @@ Pictet speaks of the original tongues, in the plural. Let us not forget the Old 
 
 I have written on this before. If you are still asking [whether the biblical languages are necessary in ministerial training](/blog/are-the-biblical-languages-necessary-in-ministerial-training), or [whether it is a waste of time to learn them](/blog/is-it-a-waste-of-time-to-learn-the-biblical-languages), I encourage you to read those posts. You may also be helped by these reminders to [make time to learn the languages](/blog/make-time-to-learn-the-languages) and to [study the biblical languages](/blog/study-the-biblical-languages) for the sake of the pulpit.
 
-So where shall you begin? Take a grammar, set a modest time each day, and do not walk alone. If you already have some Greek, here are [reading plans for the Greek New Testament](/blog/reading-plans-for-the-greek-new-testament). For the Old Testament, you may try [reading the Psalms in Hebrew](/blog/reading-the-psalms-in-hebrew).
+So where shall you begin? I would encourage a natural approach, informed by second language acquisition, over one that is primarily grammar and translation. Seek out much comprehensible input, set a modest time each day, and do not walk alone. If you already have some Greek, here are [reading plans for the Greek New Testament](/blog/reading-plans-for-the-greek-new-testament). For the Old Testament, you may try [reading the Psalms in Hebrew](/blog/reading-the-psalms-in-hebrew).
 
 Let us be clear about this: the languages do not replace prayer and piety, but those who would teach God's Word should labor to read it as it was given. I pray that the Spirit who gave the Word would grant us light as we study it this year.
 
