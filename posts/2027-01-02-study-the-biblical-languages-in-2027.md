@@ -8,7 +8,7 @@ tags:
 draft: true
 author: "Jeff Chavez"
 updatedAt: "2027-01-01"
-updateCount: 2
+updateCount: 3
 ---
 
 It is a new year for every one of us! Let 2027 be the year that you take up the biblical languages.
@@ -23,11 +23,11 @@ Third comes the study of the original tongues. Pictet is careful here. It is not
 
 ## Firsthand Access to the Text
 
-Rodney J. Decker writes,
+Rodney J. Decker writes on the importance of learning the language firsthand instead of depending on others,
 
 > "In learning Koine Greek, you will be gaining the ability to interact with important texts firsthand. No longer will you be totally dependent on secondhand or thirdhand translations and commentaries. Direct access to such literary works is a crucial ability, whether you seek to understand some of these texts as authoritative divine revelation that you will then proclaim to a congregation, or whether your goal is an accurate understanding of the ancient world."[^3]
 
-I thank God for good translations and faithful commentaries. Nevertheless, there is a joy in hearing the Apostle in his own words. I have found this to be true. Timothy Paul Jones' [plan that takes you through the Greek New Testament in a year](/blog/reading-through-the-greek-new-testament-in-a-year) has greatly helped me improve my reading skills and familiarity with the text. To borrow Pictet's image, firsthand access is what lets a teacher see the waters for himself and not merely rely on the report of other sailors.
+I thank God for good translations and faithful commentaries. And I am not advocating ignoring those good resources. Nevertheless, there is a joy in hearing the Apostle in his own words. I have found this to be true. Timothy Paul Jones' [plan that takes you through the Greek New Testament in a year](/blog/reading-through-the-greek-new-testament-in-a-year) has greatly helped me improve my reading skills and familiarity with the text. To borrow Pictet's image, firsthand access is what lets a teacher see the waters for himself and not merely rely on the report of other sailors.
 
 ## Reading and Not Merely Computing
 
@@ -53,7 +53,7 @@ I have written on this before. If you are still asking [whether the biblical lan
 
 So where shall you begin? I would encourage a natural approach, informed by second language acquisition, over one that is primarily grammar and translation. Seek out much comprehensible input, set a modest time each day, and do not walk alone. If you already have some Greek, here are [reading plans for the Greek New Testament](/blog/reading-plans-for-the-greek-new-testament). For the Old Testament, you may try [reading the Psalms in Hebrew](/blog/reading-the-psalms-in-hebrew).
 
-Let us be clear about this: the languages do not replace prayer and piety, but those who would teach God's Word should labor to read it as it was given. Coxe once wrote that it is to have a hard forehead to deny the usefulness of learning the languages for a minister.[^6] I pray that the Spirit who gave the Word would grant us light as we study it this year.
+Let us be clear about this: the languages do not replace prayer and piety, but those who would teach God's Word should labor to read it as it was given. Coxe once wrote that it is to have a hard forehead to deny the usefulness of learning the languages for a minister.[^6] I am closely reading and memorizing (by God's grace) the gospel of Mark in Koine Greek this year; what about you? I pray that the Spirit who gave the Word would grant us light as we study it this year. 
 
 Soli Deo Gloria!
 
