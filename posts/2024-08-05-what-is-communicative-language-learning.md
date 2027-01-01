@@ -4,8 +4,10 @@ date: "2024-08-05"
 excerpt: "For centuries, the study of Biblical languages like Koine Greek has relied heavily on the grammar-translation method."
 tags:
   - "Biblical Languages"
-draft: true
+dropCapParagraph: 1
 author: "Jeff Chavez"
+updatedAt: "2027-01-01"
+updateCount: 1
 ---
 
 For centuries, the study of Biblical languages like [Koine Greek](/blog/reading-plans-for-the-greek-new-testament) has relied heavily on the **grammar-translation method**. This traditional approach focuses on memorizing grammatical rules and translating texts word-for-word. While it has its place, a more effective and engaging approach has emerged: the **communicative approach**.
