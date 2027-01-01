@@ -1,5 +1,5 @@
 ---
-title: "Study the Biblical Languages in 2027"
+title: "Learn and Study the Biblical Languages in 2027"
 date: "2027-01-02"
 excerpt: "Let 2027 be the year that you take up the biblical languages."
 tags:
@@ -7,23 +7,19 @@ tags:
   - "Devotional"
 draft: true
 author: "Jeff Chavez"
+updatedAt: "2027-01-01"
+updateCount: 1
 ---
 
-Let 2027 be the year that you take up the biblical languages.
+It's a new year for every one of us! Let 2027 be the year that you take up the biblical languages.
 
-## Pictet on the True Sense of Scripture
+Benedict Pictet, in his chapter "Of the Perspicuity of the Scriptures," is a fitting reminder,
 
-Benedict Pictet, in his chapter "Of the Perspicuity of the Scriptures," writes,
+> "To find out the true sense of the scriptures, and their interpretation, the following things are necessary:—1. Frequent prayer; for the word is to be understood through the same Spirit who dictated it. 2. A mind free from preconceived opinions, and attached to the truth, and desirous of cultivating true piety. 3. **The study of the original tongues, which, however, is not absolutely necessary to all, but to those only who have to instruct others as well as themselves**, and to refute opponents. Just as in naval matters, greater skill is required in him who sails over the ocean to distant countries, than in the man who crosses a small river in a light boat."[^1]
 
-> "To find out the true sense of the scriptures, and their interpretation, the following things are necessary:—1. Frequent prayer; for the word is to be understood through the same Spirit who dictated it. 2. A mind free from preconceived opinions, and attached to the truth, and desirous of cultivating true piety. 3. The study of the original tongues, which, however, is not absolutely necessary to all, but to those only who have to instruct others as well as themselves, and to refute opponents. Just as in naval matters, greater skill is required in him who sails over the ocean to distant countries, than in the man who crosses a small river in a light boat."[^1]
+I think Pictet is worth hearing slowly. Notice first the order. Pictet does not begin with grammar but with prayer. A man may parse every verb in the New Testament and yet remain a stranger to its Author.  Second, Pictet asks for a mind that is free from preconceived opinions, attached to the truth, and desirous of piety. The languages are not a weapon to force the text to say what we already wish it to say. How easy it is to appeal to "the Greek" in order to escape the plain meaning of a passage and sound an expert! We study the original tongues so that we may submit to the text, and our aim is not merely to know more but to be more like Christ
 
-I think Pictet is worth hearing slowly. Notice first the order. Pictet does not begin with grammar but with prayer. The Word is to be understood through the same Spirit who dictated it. A man may parse every verb in the New Testament and yet remain a stranger to its Author. Therefore, we open our lexicons on our knees.
-
-Second, Pictet asks for a mind that is free from preconceived opinions, attached to the truth, and desirous of piety. The languages are not a weapon to force the text to say what we already wish it to say. How easy it is to appeal to "the Greek" in order to escape the plain meaning of a passage! We study the original tongues so that we may submit to the text, and our aim is not merely to know more but to be more godly.
-
-Third comes the study of the original tongues. Pictet is careful here. It is not absolutely necessary to all. The perspicuity of Scripture means that what is necessary for salvation is plainly revealed, and a believer with a faithful translation in hand truly has the Word of God. God forbid that we should make Hebrew and Greek a condition of knowing Christ! Yet they are necessary for those who have to instruct others and to refute opponents. Pastors and teachers do not cross a small river in a light boat. They sail over the ocean with others on board.
-
-How about you? You may not be a pastor. Even so, if God has given you the time and the opportunity, why remain on the riverbank?
+Third comes the study of the original tongues. Pictet is careful here. It is not absolutely necessary to all, and I am certain that not everyone is gifted with the intellectual capacity to learn them. That's why I advocate learning it the natural way! (FN: What is Communicative Language Learning?) Yet they are necessary for those who have to instruct others primarily. How about you? You may not be a pastor. Even so, if God has given you the time and the opportunity, learn and master the languages!
 
 ## Firsthand Access to the Text
 
@@ -59,7 +55,7 @@ Let us be clear about this: the languages do not replace prayer and piety, but t
 
 Soli Deo Gloria!
 
-[^1]: Benedict Pictet, *Christian Theology*, trans. Frederick Reyroux (London: R. B. Seeley and W. Burnside, 1834), 1.10.
+[^1]: Benedict Pictet, *Christian Theology*, trans. Frederick Reyroux (London: R. B. Seeley and W. Burnside, 1834), 1.10. (emphasis added)
 
 [^2]: Rodney J. Decker, *Reading Koine Greek: An Introduction and Integrated Workbook* (Grand Rapids: Baker Academic, 2014).
 
