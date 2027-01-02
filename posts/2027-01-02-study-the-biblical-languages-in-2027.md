@@ -5,10 +5,9 @@ excerpt: "Let 2027 be the year that you take up the biblical languages."
 tags:
   - "Biblical Languages"
   - "Devotional"
-draft: true
 author: "Jeff Chavez"
-updatedAt: "2027-01-01"
-updateCount: 3
+updatedAt: "2027-01-02"
+updateCount: 4
 ---
 
 It is a new year for every one of us! Let 2027 be the year that you take up the biblical languages.
@@ -27,7 +26,7 @@ Rodney J. Decker writes on the importance of learning the language firsthand ins
 
 > "In learning Koine Greek, you will be gaining the ability to interact with important texts firsthand. No longer will you be totally dependent on secondhand or thirdhand translations and commentaries. Direct access to such literary works is a crucial ability, whether you seek to understand some of these texts as authoritative divine revelation that you will then proclaim to a congregation, or whether your goal is an accurate understanding of the ancient world."[^3]
 
-I thank God for good translations and faithful commentaries. And I am not advocating ignoring those good resources. Nevertheless, there is a joy in hearing the Apostle in his own words. I have found this to be true. Timothy Paul Jones' [plan that takes you through the Greek New Testament in a year](/blog/reading-through-the-greek-new-testament-in-a-year) has greatly helped me improve my reading skills and familiarity with the text. To borrow Pictet's image, firsthand access is what lets a teacher see the waters for himself and not merely rely on the report of other sailors.
+I thank God for good translations and faithful commentaries. And I am not advocating ignoring those good resources. Nevertheless, there is a joy in hearing the Scriptures in the original words. I have found this to be true. Timothy Paul Jones' [plan that takes you through the Greek New Testament in a year](/blog/reading-through-the-greek-new-testament-in-a-year) has greatly helped me improve my reading skills and familiarity with the text. To borrow Pictet's image, firsthand access is what lets a teacher see the waters for himself and not merely rely on the report of other sailors.
 
 ## Reading and Not Merely Computing
 
